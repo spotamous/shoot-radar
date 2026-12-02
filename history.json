@@ -1,13 +1,53 @@
 {
   "entries": [
     {
+      "id": "taggerty-river-mjcs|fog|2026-12-05",
+      "t": 1796410185000,
+      "key": "fog",
+      "locId": "taggerty-river-mjcs",
+      "loc": "Taggerty River",
+      "score": 78,
+      "why": "Visibility 2.3 km, humidity 98%, wind 4 km/h around 3:49am",
+      "sent": 1796187563558
+    },
+    {
+      "id": "cathedral-abnm|fog|2026-12-05",
+      "t": 1796410155000,
+      "key": "fog",
+      "locId": "cathedral-abnm",
+      "loc": "Cathedral Ranges",
+      "score": 93,
+      "why": "Visibility 480 m, humidity 100%, wind 8 km/h around 4:49am",
+      "sent": 1796187563558
+    },
+    {
+      "id": "mount-buffalo-664r|sunset|2026-12-04",
+      "t": 1796375952000,
+      "key": "sunset",
+      "locId": "mount-buffalo-664r",
+      "loc": "Mount Buffalo",
+      "score": 73,
+      "why": "Mid/high cloud 31%, low cloud 41% here / 34% on the horizon",
+      "sent": 1796187563558
+    },
+    {
+      "id": "mount-mckay-eta1|sunset|2026-12-04",
+      "t": 1796375832000,
+      "key": "sunset",
+      "locId": "mount-mckay-eta1",
+      "loc": "Mount McKay",
+      "score": 87,
+      "why": "Mid/high cloud 62%, low cloud 27% here / 5% on the horizon",
+      "sent": 1796187563558
+    },
+    {
       "id": "gunnamatta|swell|2026-12-04",
       "t": 1796374208000,
       "key": "swell",
       "locId": "gunnamatta",
       "loc": "Gunnamatta Beach",
       "score": 71,
-      "why": "Swell 3.3 m @ 12 s from SW around 7:50pm (golden hour)",
+      "why": "Swell 3.4 m @ 12 s from SW around 7:50pm (golden hour)",
       "sent": 1796115911110
     },
     {
@@ -16,8 +56,8 @@
       "key": "swell",
       "locId": "flinders-blowhole",
       "loc": "Flinders Blowhole",
-      "score": 89,
-      "why": "Swell 3.3 m @ 12 s from SW around 7:49pm (golden hour); high tide rising (high wanted)",
+      "score": 90,
+      "why": "Swell 3.4 m @ 12 s from SW around 7:49pm (golden hour); high tide rising (high wanted)",
       "sent": 1796115911110
     },
     {
@@ -26,8 +66,8 @@
       "key": "swell",
       "locId": "cape-schanck",
       "loc": "Cape Schanck (Pulpit Rock)",
-      "score": 72,
-      "why": "Swell 3.4 m @ 12 s from SW around 7:49pm (golden hour)",
+      "score": 74,
+      "why": "Swell 3.5 m @ 12 s from SW around 7:49pm (golden hour)",
       "sent": 1796115911110
     },
     {
@@ -36,8 +76,8 @@
       "key": "swell",
       "locId": "cape-woolamai",
       "loc": "Cape Woolamai (The Pinnacles)",
-      "score": 63,
-      "why": "Swell 3.1 m @ 12 s from SW around 7:47pm (golden hour)",
+      "score": 62,
+      "why": "Swell 3.0 m @ 12 s from SW around 7:47pm (golden hour)",
       "sent": 1796115911110
     },
     {
@@ -56,8 +96,8 @@
       "key": "sunrise",
       "locId": "albert-park-i4kh",
       "loc": "Albert Park",
-      "score": 98,
-      "why": "Mid/high cloud 38%, low cloud 6% here / 3% on the horizon",
+      "score": 86,
+      "why": "Mid/high cloud 51%, low cloud 17% here / 19% on the horizon",
       "sent": 1796070660502
     },
     {
@@ -66,9 +106,39 @@
       "key": "sunrise",
       "locId": "rowville-xpvw",
       "loc": "Rowville",
-      "score": 88,
-      "why": "Mid/high cloud 35%, low cloud 7% here / 16% on the horizon",
+      "score": 65,
+      "why": "Mid/high cloud 76%, low cloud 24% here / 30% on the horizon",
       "sent": 1796070660502
+    },
+    {
+      "id": "rowville-xpvw|fog|2026-12-04",
+      "t": 1796323814000,
+      "key": "fog",
+      "locId": "rowville-xpvw",
+      "loc": "Rowville",
+      "score": 72,
+      "why": "Visibility 840 m, humidity 91%, wind 10 km/h around 6:50am",
+      "sent": 1796187563558
+    },
+    {
+      "id": "portsea-2rdc|sunrise|2026-12-04",
+      "t": 1796323808000,
+      "key": "sunrise",
+      "locId": "portsea-2rdc",
+      "loc": "Portsea",
+      "score": 79,
+      "why": "Mid/high cloud 54%, low cloud 41% here / 27% on the horizon",
+      "sent": 1796187563558
+    },
+    {
+      "id": "gunnamatta|sunrise|2026-12-04",
+      "t": 1796323808000,
+      "key": "sunrise",
+      "locId": "gunnamatta",
+      "loc": "Gunnamatta Beach",
+      "score": 77,
+      "why": "Mid/high cloud 54%, low cloud 41% here / 30% on the horizon",
+      "sent": 1796187563558
     },
     {
       "id": "taggerty-river-mjcs|fog|2026-12-04",
@@ -76,9 +146,19 @@
       "key": "fog",
       "locId": "taggerty-river-mjcs",
       "loc": "Taggerty River",
-      "score": 84,
-      "why": "Visibility 500 m, humidity 96%, wind 2 km/h around 3:49am",
+      "score": 89,
+      "why": "Visibility 460 m, humidity 91%, wind 4 km/h around 2:49am",
       "sent": 1796070660502
+    },
+    {
+      "id": "cape-schanck|sunrise|2026-12-04",
+      "t": 1796323778000,
+      "key": "sunrise",
+      "locId": "cape-schanck",
+      "loc": "Cape Schanck (Pulpit Rock)",
+      "score": 76,
+      "why": "Mid/high cloud 63%, low cloud 34% here / 31% on the horizon",
+      "sent": 1796187563558
     },
     {
       "id": "cathedral-abnm|fog|2026-12-04",
@@ -86,9 +166,19 @@
       "key": "fog",
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
-      "score": 90,
-      "why": "Visibility 240 m, humidity 94%, wind 5 km/h around 2:49am",
+      "score": 92,
+      "why": "Visibility 240 m, humidity 93%, wind 6 km/h around 2:49am",
       "sent": 1796115911110
+    },
+    {
+      "id": "mount-donna-buang-x8z6|sunrise|2026-12-04",
+      "t": 1796323729000,
+      "key": "sunrise",
+      "locId": "mount-donna-buang-x8z6",
+      "loc": "Mount Donna Buang",
+      "score": 91,
+      "why": "Mid/high cloud 38%, low cloud 3% here / 13% on the horizon",
+      "sent": 1796187563558
     },
     {
       "id": "mount-buffalo-664r|sunrise|2026-12-04",
@@ -146,8 +236,8 @@
       "key": "sunset",
       "locId": "gunnamatta",
       "loc": "Gunnamatta Beach",
-      "score": 89,
-      "why": "Mid/high cloud 30%, low cloud 0% here / 0% on the horizon",
+      "score": 100,
+      "why": "Mid/high cloud 37%, low cloud 0% here / 0% on the horizon",
       "sent": 1796115911110
     },
     {
@@ -156,8 +246,8 @@
       "key": "sunset",
       "locId": "portsea-2rdc",
       "loc": "Portsea",
-      "score": 89,
-      "why": "Mid/high cloud 30%, low cloud 0% here / 0% on the horizon",
+      "score": 100,
+      "why": "Mid/high cloud 37%, low cloud 0% here / 0% on the horizon",
       "sent": 1796115911110
     },
     {
@@ -166,8 +256,8 @@
       "key": "sunset",
       "locId": "cape-schanck",
       "loc": "Cape Schanck (Pulpit Rock)",
-      "score": 100,
-      "why": "Mid/high cloud 31%, low cloud 0% here / 0% on the horizon",
+      "score": 61,
+      "why": "Mid/high cloud 21%, low cloud 0% here / 0% on the horizon",
       "sent": 1796070660502
     },
     {
@@ -176,8 +266,8 @@
       "key": "sunset",
       "locId": "flinders-blowhole",
       "loc": "Flinders Blowhole",
-      "score": 100,
-      "why": "Mid/high cloud 31%, low cloud 0% here / 0% on the horizon",
+      "score": 61,
+      "why": "Mid/high cloud 21%, low cloud 0% here / 0% on the horizon",
       "sent": 1796070660502
     },
     {
@@ -211,6 +301,16 @@
       "sent": 1796115911110
     },
     {
+      "id": "mount-mckay-eta1|sunset|2026-12-03",
+      "t": 1796289378000,
+      "key": "sunset",
+      "locId": "mount-mckay-eta1",
+      "loc": "Mount McKay",
+      "score": 84,
+      "why": "Mid/high cloud 28%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796187563558
+    },
+    {
       "id": "mount-william-he8i|fog|2026-12-03",
       "t": 1796238146000,
       "key": "fog",
@@ -237,7 +337,7 @@
       "locId": "albert-park-i4kh",
       "loc": "Albert Park",
       "score": 99,
-      "why": "Visibility 360 m, humidity 100%, wind 0 km/h around 5:51am",
+      "why": "Visibility 480 m, humidity 99%, wind 2 km/h around 6:51am",
       "sent": 1796070660502
     },
     {
@@ -251,13 +351,23 @@
       "sent": 1796002682444
     },
     {
+      "id": "portsea-2rdc|fog|2026-12-03",
+      "t": 1796237419000,
+      "key": "fog",
+      "locId": "portsea-2rdc",
+      "loc": "Portsea",
+      "score": 81,
+      "why": "Visibility 640 m, humidity 97%, wind 3 km/h around 6:50am",
+      "sent": 1796187563558
+    },
+    {
       "id": "flinders-blowhole|fog|2026-12-03",
       "t": 1796237389000,
       "key": "fog",
       "locId": "flinders-blowhole",
       "loc": "Flinders Blowhole",
-      "score": 74,
-      "why": "Visibility 18.5 km, humidity 97%, wind 4 km/h around 2:49am",
+      "score": 95,
+      "why": "Visibility 480 m, humidity 98%, wind 1 km/h around 6:49am",
       "sent": 1796002682444
     },
     {
@@ -416,8 +526,8 @@
       "key": "sunset",
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
-      "score": 67,
-      "why": "Mid/high cloud 23%, low cloud 0% here / 0% on the horizon",
+      "score": 84,
+      "why": "Mid/high cloud 28%, low cloud 0% here / 0% on the horizon",
       "sent": 1795969822478
     },
     {
@@ -4889,116 +4999,6 @@
       "score": 75,
       "why": "Thunderstorm forecast around 2:00pm, 94% rain chance",
       "sent": 1793563943490
-    },
-    {
-      "id": "cape-schanck|storm|2026-11-04",
-      "t": 1793761200000,
-      "key": "storm",
-      "locId": "cape-schanck",
-      "loc": "Cape Schanck (Pulpit Rock)",
-      "score": 75,
-      "why": "Thunderstorm forecast around 2:00pm, 96% rain chance",
-      "sent": 1793737693252
-    },
-    {
-      "id": "port-campbell-national-park-3e78|storm|2026-11-04",
-      "t": 1793757600000,
-      "key": "storm",
-      "locId": "port-campbell-national-park-3e78",
-      "loc": "Port Campbell National Park",
-      "score": 75,
-      "why": "Thunderstorm forecast around 1:00pm, 86% rain chance",
-      "sent": 1793563943490
-    },
-    {
-      "id": "mount-william-he8i|fog|2026-11-04",
-      "t": 1793733644000,
-      "key": "fog",
-      "locId": "mount-william-he8i",
-      "loc": "Mount William",
-      "score": 74,
-      "why": "Visibility 1.5 km, humidity 99%, wind 1 km/h around 3:20am",
-      "sent": 1793521543917
-    },
-    {
-      "id": "mount-william-he8i|sunrise|2026-11-04",
-      "t": 1793733644000,
-      "key": "sunrise",
-      "locId": "mount-william-he8i",
-      "loc": "Mount William",
-      "score": 97,
-      "why": "Mid/high cloud 69%, low cloud 4% here / 4% on the horizon",
-      "sent": 1793651118058
-    },
-    {
-      "id": "mepunga-77d3|sunrise|2026-11-04",
-      "t": 1793733508000,
-      "key": "sunrise",
-      "locId": "mepunga-77d3",
-      "loc": "Childers Cove",
-      "score": 72,
-      "why": "Mid/high cloud 63%, low cloud 9% here / 36% on the horizon",
-      "sent": 1793609055038
-    },
-    {
-      "id": "albert-park-i4kh|fog|2026-11-04",
-      "t": 1793733038000,
-      "key": "fog",
-      "locId": "albert-park-i4kh",
-      "loc": "Albert Park",
-      "score": 73,
-      "why": "Visibility 760 m, humidity 93%, wind 6 km/h around 6:10am",
-      "sent": 1793477471659
-    },
-    {
-      "id": "portsea-2rdc|sunrise|2026-11-04",
-      "t": 1793732982000,
-      "key": "sunrise",
-      "locId": "portsea-2rdc",
-      "loc": "Portsea",
-      "score": 62,
-      "why": "Mid/high cloud 85%, low cloud 1% here / 0% on the horizon",
-      "sent": 1793477471659
-    },
-    {
-      "id": "rowville-xpvw|sunrise|2026-11-04",
-      "t": 1793732958000,
-      "key": "sunrise",
-      "locId": "rowville-xpvw",
-      "loc": "Rowville",
-      "score": 63,
-      "why": "Mid/high cloud 69%, low cloud 72% here / 0% on the horizon",
-      "sent": 1793477471659
-    },
-    {
-      "id": "rowville-xpvw|fog|2026-11-04",
-      "t": 1793732958000,
-      "key": "fog",
-      "locId": "rowville-xpvw",
-      "loc": "Rowville",
-      "score": 73,
-      "why": "Visibility 780 m, humidity 98%, wind 11 km/h around 5:09am",
-      "sent": 1793477471659
-    },
-    {
-      "id": "taggerty-river-mjcs|fog|2026-11-04",
-      "t": 1793732900000,
-      "key": "fog",
-      "locId": "taggerty-river-mjcs",
-      "loc": "Taggerty River",
-      "score": 70,
-      "why": "Visibility 880 m, humidity 94%, wind 2 km/h around 6:08am",
-      "sent": 1793477471659
-    },
-    {
-      "id": "cathedral-abnm|fog|2026-11-04",
-      "t": 1793732877000,
-      "key": "fog",
-      "locId": "cathedral-abnm",
-      "loc": "Cathedral Ranges",
-      "score": 82,
-      "why": "Visibility 340 m, humidity 100%, wind 4 km/h around 3:07am",
-      "sent": 1793477471659
     }
   ],
   "keepalive": 1794935047678
