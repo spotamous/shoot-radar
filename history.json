@@ -1,14 +1,34 @@
 {
   "entries": [
     {
+      "id": "mount-buffalo-664r|fog|2026-12-07",
+      "t": 1796582815000,
+      "key": "fog",
+      "locId": "mount-buffalo-664r",
+      "loc": "Mount Buffalo",
+      "score": 72,
+      "why": "Visibility 6.8 km, humidity 97%, wind 2 km/h around 3:46am",
+      "sent": 1796401475182
+    },
+    {
       "id": "mount-mckay-eta1|fog|2026-12-07",
       "t": 1796582671000,
       "key": "fog",
       "locId": "mount-mckay-eta1",
       "loc": "Mount McKay",
-      "score": 100,
-      "why": "Visibility 280 m, humidity 100%, wind 13 km/h around 6:44am",
+      "score": 91,
+      "why": "Visibility 340 m, humidity 100%, wind 6 km/h around 5:44am",
       "sent": 1796329095139
+    },
+    {
+      "id": "rowville-xpvw|storm|2026-12-07",
+      "t": 1796565600000,
+      "key": "storm",
+      "locId": "rowville-xpvw",
+      "loc": "Rowville",
+      "score": 86,
+      "why": "Thunderstorm forecast around 1:00am, 99% rain chance, after dark (lightning)",
+      "sent": 1796401475182
     },
     {
       "id": "mount-buffalo-664r|sunset|2026-12-06",
@@ -16,8 +36,8 @@
       "key": "sunset",
       "locId": "mount-buffalo-664r",
       "loc": "Mount Buffalo",
-      "score": 99,
-      "why": "Mid/high cloud 30%, low cloud 0% here / 0% on the horizon",
+      "score": 75,
+      "why": "Mid/high cloud 80%, low cloud 0% here / 0% on the horizon",
       "sent": 1796289988161
     },
     {
@@ -37,7 +57,7 @@
       "locId": "mount-william-he8i",
       "loc": "Mount William",
       "score": 100,
-      "why": "Visibility 260 m, humidity 100%, wind 0 km/h around 3:02am",
+      "why": "Visibility 120 m, humidity 100%, wind 0 km/h around 3:02am",
       "sent": 1796289988161
     },
     {
@@ -46,9 +66,19 @@
       "key": "fog",
       "locId": "mepunga-77d3",
       "loc": "Childers Cove",
-      "score": 100,
-      "why": "Visibility 240 m, humidity 98%, wind 13 km/h around 6:58am",
+      "score": 60,
+      "why": "Visibility 1.9 km, humidity 97%, wind 10 km/h around 5:58am",
       "sent": 1796289988161
+    },
+    {
+      "id": "port-campbell-national-park-3e78|fog|2026-12-06",
+      "t": 1796497001000,
+      "key": "fog",
+      "locId": "port-campbell-national-park-3e78",
+      "loc": "Port Campbell National Park",
+      "score": 96,
+      "why": "Visibility 360 m, humidity 98%, wind 12 km/h around 4:56am",
+      "sent": 1796401475182
     },
     {
       "id": "rowville-xpvw|fog|2026-12-06",
@@ -66,8 +96,8 @@
       "key": "fog",
       "locId": "cape-woolamai",
       "loc": "Cape Woolamai (The Pinnacles)",
-      "score": 60,
-      "why": "Visibility 1.8 km, humidity 96%, wind 8 km/h around 5:47am",
+      "score": 85,
+      "why": "Visibility 560 m, humidity 99%, wind 10 km/h around 5:47am",
       "sent": 1796289988161
     },
     {
@@ -116,8 +146,8 @@
       "key": "swell",
       "locId": "flinders-blowhole",
       "loc": "Flinders Blowhole",
-      "score": 80,
-      "why": "Swell 3.3 m @ 11 s from SW around 6:49am (golden hour); high tide rising (high wanted)",
+      "score": 73,
+      "why": "Swell 3.2 m @ 11 s from SW around 6:49am (golden hour); high tide rising (high wanted)",
       "sent": 1796289988161
     },
     {
@@ -137,7 +167,7 @@
       "locId": "mount-william-he8i",
       "loc": "Mount William",
       "score": 80,
-      "why": "Visibility 23.9 km, humidity 97%, wind 4 km/h around 6:02am",
+      "why": "Visibility 23.9 km, humidity 98%, wind 2 km/h around 5:02am",
       "sent": 1796329095139
     },
     {
@@ -176,8 +206,8 @@
       "key": "swell",
       "locId": "gunnamatta",
       "loc": "Gunnamatta Beach",
-      "score": 62,
-      "why": "Swell 3.2 m @ 11 s from SW around 5:49am (golden hour)",
+      "score": 57,
+      "why": "Swell 3.1 m @ 11 s from SW around 5:49am (golden hour)",
       "sent": 1796289988161
     },
     {
@@ -196,8 +226,8 @@
       "key": "swell",
       "locId": "cape-schanck",
       "loc": "Cape Schanck (Pulpit Rock)",
-      "score": 65,
-      "why": "Swell 3.4 m @ 11 s from SW around 5:49am (golden hour)",
+      "score": 61,
+      "why": "Swell 3.3 m @ 11 s from SW around 5:49am (golden hour)",
       "sent": 1796289988161
     },
     {
@@ -206,8 +236,8 @@
       "key": "fog",
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
-      "score": 98,
-      "why": "Visibility 440 m, humidity 100%, wind 6 km/h around 4:49am",
+      "score": 59,
+      "why": "Visibility 1.4 km, humidity 98%, wind 8 km/h around 2:49am",
       "sent": 1796187563558
     },
     {
@@ -226,8 +256,8 @@
       "key": "swell",
       "locId": "cape-woolamai",
       "loc": "Cape Woolamai (The Pinnacles)",
-      "score": 60,
-      "why": "Swell 3.1 m @ 11 s from SW around 5:47am (golden hour)",
+      "score": 55,
+      "why": "Swell 3.0 m @ 11 s from SW around 5:47am (golden hour)",
       "sent": 1796289988161
     },
     {
@@ -4968,36 +4998,6 @@
       "loc": "Mount Donna Buang",
       "score": 91,
       "why": "Mid/high cloud 62%, low cloud 20% here / 13% on the horizon",
-      "sent": 1793737693252
-    },
-    {
-      "id": "cathedral-abnm|sunset|2026-11-06",
-      "t": 1793955351000,
-      "key": "sunset",
-      "locId": "cathedral-abnm",
-      "loc": "Cathedral Ranges",
-      "score": 93,
-      "why": "Mid/high cloud 33%, low cloud 15% here / 4% on the horizon",
-      "sent": 1793824184685
-    },
-    {
-      "id": "mount-buffalo-664r|sunset|2026-11-06",
-      "t": 1793955039000,
-      "key": "sunset",
-      "locId": "mount-buffalo-664r",
-      "loc": "Mount Buffalo",
-      "score": 96,
-      "why": "Mid/high cloud 65%, low cloud 9% here / 5% on the horizon",
-      "sent": 1793824184685
-    },
-    {
-      "id": "mount-mckay-eta1|sunset|2026-11-06",
-      "t": 1793954916000,
-      "key": "sunset",
-      "locId": "mount-mckay-eta1",
-      "loc": "Mount McKay",
-      "score": 82,
-      "why": "Mid/high cloud 45%, low cloud 9% here / 24% on the horizon",
       "sent": 1793737693252
     }
   ],
