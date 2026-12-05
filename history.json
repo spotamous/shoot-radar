@@ -1,6 +1,66 @@
 {
   "entries": [
     {
+      "id": "albert-park-i4kh|sunrise|2026-12-08",
+      "t": 1796669484000,
+      "key": "sunrise",
+      "locId": "albert-park-i4kh",
+      "loc": "Albert Park",
+      "score": 70,
+      "why": "Mid/high cloud 74%, low cloud 13% here / 29% on the horizon",
+      "sent": 1796436305080
+    },
+    {
+      "id": "rowville-xpvw|sunrise|2026-12-08",
+      "t": 1796669395000,
+      "key": "sunrise",
+      "locId": "rowville-xpvw",
+      "loc": "Rowville",
+      "score": 70,
+      "why": "Mid/high cloud 58%, low cloud 15% here / 38% on the horizon",
+      "sent": 1796436305080
+    },
+    {
+      "id": "taggerty-river-mjcs|fog|2026-12-08",
+      "t": 1796669376000,
+      "key": "fog",
+      "locId": "taggerty-river-mjcs",
+      "loc": "Taggerty River",
+      "score": 92,
+      "why": "Visibility 400 m, humidity 99%, wind 1 km/h around 5:49am",
+      "sent": 1796436305080
+    },
+    {
+      "id": "cathedral-abnm|fog|2026-12-08",
+      "t": 1796669345000,
+      "key": "fog",
+      "locId": "cathedral-abnm",
+      "loc": "Cathedral Ranges",
+      "score": 89,
+      "why": "Visibility 340 m, humidity 99%, wind 9 km/h around 3:49am",
+      "sent": 1796436305080
+    },
+    {
+      "id": "mount-donna-buang-x8z6|sunrise|2026-12-08",
+      "t": 1796669311000,
+      "key": "sunrise",
+      "locId": "mount-donna-buang-x8z6",
+      "loc": "Mount Donna Buang",
+      "score": 83,
+      "why": "Mid/high cloud 68%, low cloud 2% here / 23% on the horizon",
+      "sent": 1796436305080
+    },
+    {
+      "id": "mount-william-he8i|sunset|2026-12-07",
+      "t": 1796636381000,
+      "key": "sunset",
+      "locId": "mount-william-he8i",
+      "loc": "Mount William",
+      "score": 95,
+      "why": "Mid/high cloud 63%, low cloud 2% here / 8% on the horizon",
+      "sent": 1796436305080
+    },
+    {
       "id": "mount-buffalo-664r|fog|2026-12-07",
       "t": 1796582815000,
       "key": "fog",
@@ -21,6 +81,16 @@
       "sent": 1796329095139
     },
     {
+      "id": "cape-schanck|wind|2026-12-07",
+      "t": 1796569200000,
+      "key": "wind",
+      "locId": "cape-schanck",
+      "loc": "Cape Schanck (Pulpit Rock)",
+      "score": 55,
+      "why": "Gusts to 75 km/h around 2:00am",
+      "sent": 1796436305080
+    },
+    {
       "id": "rowville-xpvw|storm|2026-12-07",
       "t": 1796565600000,
       "key": "storm",
@@ -29,6 +99,16 @@
       "score": 86,
       "why": "Thunderstorm forecast around 1:00am, 99% rain chance, after dark (lightning)",
       "sent": 1796401475182
+    },
+    {
+      "id": "cathedral-abnm|sunset|2026-12-06",
+      "t": 1796549203000,
+      "key": "sunset",
+      "locId": "cathedral-abnm",
+      "loc": "Cathedral Ranges",
+      "score": 90,
+      "why": "Mid/high cloud 74%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796436305080
     },
     {
       "id": "mount-buffalo-664r|sunset|2026-12-06",
@@ -56,8 +136,8 @@
       "key": "fog",
       "locId": "mount-william-he8i",
       "loc": "Mount William",
-      "score": 100,
-      "why": "Visibility 120 m, humidity 100%, wind 0 km/h around 3:02am",
+      "score": 80,
+      "why": "Visibility 6.4 km, humidity 98%, wind 2 km/h around 3:02am",
       "sent": 1796289988161
     },
     {
@@ -66,8 +146,8 @@
       "key": "fog",
       "locId": "mepunga-77d3",
       "loc": "Childers Cove",
-      "score": 60,
-      "why": "Visibility 1.9 km, humidity 97%, wind 10 km/h around 5:58am",
+      "score": 100,
+      "why": "Visibility 320 m, humidity 98%, wind 12 km/h around 6:58am",
       "sent": 1796289988161
     },
     {
@@ -76,8 +156,8 @@
       "key": "fog",
       "locId": "port-campbell-national-park-3e78",
       "loc": "Port Campbell National Park",
-      "score": 96,
-      "why": "Visibility 360 m, humidity 98%, wind 12 km/h around 4:56am",
+      "score": 100,
+      "why": "Visibility 440 m, humidity 97%, wind 11 km/h around 3:56am",
       "sent": 1796401475182
     },
     {
@@ -91,13 +171,33 @@
       "sent": 1796289988161
     },
     {
+      "id": "taggerty-river-mjcs|fog|2026-12-06",
+      "t": 1796496580000,
+      "key": "fog",
+      "locId": "taggerty-river-mjcs",
+      "loc": "Taggerty River",
+      "score": 60,
+      "why": "Visibility 1.1 km, humidity 83%, wind 6 km/h around 6:49am",
+      "sent": 1796436305080
+    },
+    {
+      "id": "flinders-blowhole|fog|2026-12-06",
+      "t": 1796496563000,
+      "key": "fog",
+      "locId": "flinders-blowhole",
+      "loc": "Flinders Blowhole",
+      "score": 100,
+      "why": "Visibility 340 m, humidity 93%, wind 6 km/h around 4:49am",
+      "sent": 1796436305080
+    },
+    {
       "id": "cape-woolamai|fog|2026-12-06",
       "t": 1796496445000,
       "key": "fog",
       "locId": "cape-woolamai",
       "loc": "Cape Woolamai (The Pinnacles)",
       "score": 85,
-      "why": "Visibility 560 m, humidity 99%, wind 10 km/h around 5:47am",
+      "why": "Visibility 920 m, humidity 98%, wind 8 km/h around 5:47am",
       "sent": 1796289988161
     },
     {
@@ -4898,106 +4998,6 @@
       "loc": "Rowville",
       "score": 75,
       "why": "Thunderstorm forecast around 9:00am, 100% rain chance",
-      "sent": 1793737693252
-    },
-    {
-      "id": "mepunga-77d3|sunrise|2026-11-07",
-      "t": 1793992518000,
-      "key": "sunrise",
-      "locId": "mepunga-77d3",
-      "loc": "Childers Cove",
-      "score": 67,
-      "why": "Mid/high cloud 52%, low cloud 7% here / 19% on the horizon, 48% rain chance",
-      "sent": 1793737693252
-    },
-    {
-      "id": "rowville-xpvw|fog|2026-11-07",
-      "t": 1793991971000,
-      "key": "fog",
-      "locId": "rowville-xpvw",
-      "loc": "Rowville",
-      "score": 60,
-      "why": "Visibility 2.0 km, humidity 94%, wind 18 km/h around 4:06am",
-      "sent": 1793737693252
-    },
-    {
-      "id": "taggerty-river-mjcs|fog|2026-11-07",
-      "t": 1793991918000,
-      "key": "fog",
-      "locId": "taggerty-river-mjcs",
-      "loc": "Taggerty River",
-      "score": 80,
-      "why": "Visibility 8.4 km, humidity 98%, wind 4 km/h around 3:05am",
-      "sent": 1793824184685
-    },
-    {
-      "id": "cathedral-abnm|fog|2026-11-07",
-      "t": 1793991894000,
-      "key": "fog",
-      "locId": "cathedral-abnm",
-      "loc": "Cathedral Ranges",
-      "score": 60,
-      "why": "Visibility 2.0 km, humidity 97%, wind 9 km/h around 3:04am",
-      "sent": 1793737693252
-    },
-    {
-      "id": "mount-buffalo-664r|fog|2026-11-07",
-      "t": 1793991729000,
-      "key": "fog",
-      "locId": "mount-buffalo-664r",
-      "loc": "Mount Buffalo",
-      "score": 80,
-      "why": "Visibility 8.7 km, humidity 98%, wind 5 km/h around 7:02am",
-      "sent": 1793737693252
-    },
-    {
-      "id": "mount-mckay-eta1|fog|2026-11-07",
-      "t": 1793991589000,
-      "key": "fog",
-      "locId": "mount-mckay-eta1",
-      "loc": "Mount McKay",
-      "score": 100,
-      "why": "Visibility 500 m, humidity 100%, wind 8 km/h around 4:59am",
-      "sent": 1793737693252
-    },
-    {
-      "id": "albert-park-i4kh|storm|2026-11-07",
-      "t": 1793980800000,
-      "key": "storm",
-      "locId": "albert-park-i4kh",
-      "loc": "Albert Park",
-      "score": 86,
-      "why": "Thunderstorm forecast around 3:00am, 87% rain chance, after dark (lightning)",
-      "sent": 1793737693252
-    },
-    {
-      "id": "albert-park-i4kh|sunset|2026-11-06",
-      "t": 1793955592000,
-      "key": "sunset",
-      "locId": "albert-park-i4kh",
-      "loc": "Albert Park",
-      "score": 81,
-      "why": "Mid/high cloud 74%, low cloud 7% here / 8% on the horizon",
-      "sent": 1793737693252
-    },
-    {
-      "id": "rowville-xpvw|sunset|2026-11-06",
-      "t": 1793955544000,
-      "key": "sunset",
-      "locId": "rowville-xpvw",
-      "loc": "Rowville",
-      "score": 80,
-      "why": "Mid/high cloud 54%, low cloud 21% here / 4% on the horizon",
-      "sent": 1793737693252
-    },
-    {
-      "id": "mount-donna-buang-x8z6|sunset|2026-11-06",
-      "t": 1793955399000,
-      "key": "sunset",
-      "locId": "mount-donna-buang-x8z6",
-      "loc": "Mount Donna Buang",
-      "score": 91,
-      "why": "Mid/high cloud 62%, low cloud 20% here / 13% on the horizon",
       "sent": 1793737693252
     }
   ],
