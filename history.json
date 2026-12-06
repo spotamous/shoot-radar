@@ -76,8 +76,8 @@
       "key": "fog",
       "locId": "taggerty-river-mjcs",
       "loc": "Taggerty River",
-      "score": 67,
-      "why": "Visibility 9.5 km, humidity 98%, wind 0 km/h around 5:49am",
+      "score": 71,
+      "why": "Visibility 680 m, humidity 99%, wind 2 km/h around 5:49am",
       "sent": 1796436305080
     },
     {
@@ -86,8 +86,8 @@
       "key": "fog",
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
-      "score": 64,
-      "why": "Visibility 3.5 km, humidity 99%, wind 3 km/h around 5:49am",
+      "score": 90,
+      "why": "Visibility 340 m, humidity 100%, wind 6 km/h around 4:49am",
       "sent": 1796436305080
     },
     {
@@ -96,8 +96,8 @@
       "key": "sunrise",
       "locId": "mount-donna-buang-x8z6",
       "loc": "Mount Donna Buang",
-      "score": 83,
-      "why": "Mid/high cloud 68%, low cloud 2% here / 23% on the horizon",
+      "score": 68,
+      "why": "Mid/high cloud 79%, low cloud 0% here / 16% on the horizon",
       "sent": 1796436305080
     },
     {
@@ -106,8 +106,8 @@
       "key": "sunrise",
       "locId": "mount-buffalo-664r",
       "loc": "Mount Buffalo",
-      "score": 100,
-      "why": "Mid/high cloud 63%, low cloud 0% here / 0% on the horizon",
+      "score": 99,
+      "why": "Mid/high cloud 51%, low cloud 0% here / 1% on the horizon",
       "sent": 1796488534214
     },
     {
@@ -117,7 +117,7 @@
       "locId": "mount-mckay-eta1",
       "loc": "Mount McKay",
       "score": 100,
-      "why": "Mid/high cloud 58%, low cloud 0% here / 0% on the horizon",
+      "why": "Mid/high cloud 37%, low cloud 0% here / 0% on the horizon",
       "sent": 1796519677708
     },
     {
@@ -126,8 +126,8 @@
       "key": "sunset",
       "locId": "mount-william-he8i",
       "loc": "Mount William",
-      "score": 95,
-      "why": "Mid/high cloud 63%, low cloud 2% here / 8% on the horizon",
+      "score": 100,
+      "why": "Mid/high cloud 30%, low cloud 1% here / 0% on the horizon",
       "sent": 1796436305080
     },
     {
@@ -146,18 +146,18 @@
       "key": "fog",
       "locId": "mount-mckay-eta1",
       "loc": "Mount McKay",
-      "score": 96,
-      "why": "Visibility 500 m, humidity 100%, wind 10 km/h around 6:44am",
+      "score": 80,
+      "why": "Visibility 600 m, humidity 100%, wind 10 km/h around 6:44am",
       "sent": 1796329095139
     },
     {
       "id": "cape-schanck|wind|2026-12-07",
-      "t": 1796569200000,
+      "t": 1796572800000,
       "key": "wind",
       "locId": "cape-schanck",
       "loc": "Cape Schanck (Pulpit Rock)",
-      "score": 55,
-      "why": "Gusts to 75 km/h around 2:00am",
+      "score": 57,
+      "why": "Gusts to 76 km/h around 3:00am",
       "sent": 1796436305080
     },
     {
