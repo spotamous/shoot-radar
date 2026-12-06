@@ -1,6 +1,26 @@
 {
   "entries": [
     {
+      "id": "taggerty-river-mjcs|fog|2026-12-09",
+      "t": 1796755778000,
+      "key": "fog",
+      "locId": "taggerty-river-mjcs",
+      "loc": "Taggerty River",
+      "score": 60,
+      "why": "Visibility 1.6 km, humidity 89%, wind 5 km/h around 3:49am",
+      "sent": 1796519677708
+    },
+    {
+      "id": "cathedral-abnm|fog|2026-12-09",
+      "t": 1796755746000,
+      "key": "fog",
+      "locId": "cathedral-abnm",
+      "loc": "Cathedral Ranges",
+      "score": 100,
+      "why": "Visibility 460 m, humidity 91%, wind 10 km/h around 2:49am",
+      "sent": 1796519677708
+    },
+    {
       "id": "albert-park-i4kh|sunset|2026-12-08",
       "t": 1796722363000,
       "key": "sunset",
@@ -16,8 +36,8 @@
       "key": "sunset",
       "locId": "mount-buffalo-664r",
       "loc": "Mount Buffalo",
-      "score": 100,
-      "why": "Mid/high cloud 68%, low cloud 0% here / 0% on the horizon",
+      "score": 65,
+      "why": "Mid/high cloud 84%, low cloud 0% here / 0% on the horizon",
       "sent": 1796488534214
     },
     {
@@ -66,8 +86,8 @@
       "key": "fog",
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
-      "score": 81,
-      "why": "Visibility 240 m, humidity 99%, wind 3 km/h around 5:49am",
+      "score": 64,
+      "why": "Visibility 3.5 km, humidity 99%, wind 3 km/h around 5:49am",
       "sent": 1796436305080
     },
     {
@@ -87,8 +107,18 @@
       "locId": "mount-buffalo-664r",
       "loc": "Mount Buffalo",
       "score": 100,
-      "why": "Mid/high cloud 48%, low cloud 0% here / 0% on the horizon",
+      "why": "Mid/high cloud 63%, low cloud 0% here / 0% on the horizon",
       "sent": 1796488534214
+    },
+    {
+      "id": "mount-mckay-eta1|sunrise|2026-12-08",
+      "t": 1796669071000,
+      "key": "sunrise",
+      "locId": "mount-mckay-eta1",
+      "loc": "Mount McKay",
+      "score": 100,
+      "why": "Mid/high cloud 58%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796519677708
     },
     {
       "id": "mount-william-he8i|sunset|2026-12-07",
@@ -116,8 +146,8 @@
       "key": "fog",
       "locId": "mount-mckay-eta1",
       "loc": "Mount McKay",
-      "score": 72,
-      "why": "Visibility 540 m, humidity 100%, wind 10 km/h around 6:44am",
+      "score": 96,
+      "why": "Visibility 500 m, humidity 100%, wind 10 km/h around 6:44am",
       "sent": 1796329095139
     },
     {
@@ -156,8 +186,8 @@
       "key": "sunset",
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
-      "score": 97,
-      "why": "Mid/high cloud 57%, low cloud 0% here / 0% on the horizon",
+      "score": 99,
+      "why": "Mid/high cloud 41%, low cloud 0% here / 0% on the horizon",
       "sent": 1796436305080
     },
     {
@@ -4969,36 +4999,6 @@
       "score": 62,
       "why": "Mid/high cloud 29%, low cloud 16% here / 30% on the horizon",
       "sent": 1793954142084
-    },
-    {
-      "id": "portsea-2rdc|sunset|2026-11-07",
-      "t": 1794042149000,
-      "key": "sunset",
-      "locId": "portsea-2rdc",
-      "loc": "Portsea",
-      "score": 70,
-      "why": "Mid/high cloud 29%, low cloud 16% here / 25% on the horizon",
-      "sent": 1793996822879
-    },
-    {
-      "id": "cape-schanck|sunset|2026-11-07",
-      "t": 1794042140000,
-      "key": "sunset",
-      "locId": "cape-schanck",
-      "loc": "Cape Schanck (Pulpit Rock)",
-      "score": 87,
-      "why": "Mid/high cloud 38%, low cloud 16% here / 16% on the horizon, clearing after rain",
-      "sent": 1793996822879
-    },
-    {
-      "id": "flinders-blowhole|sunset|2026-11-07",
-      "t": 1794042140000,
-      "key": "sunset",
-      "locId": "flinders-blowhole",
-      "loc": "Flinders Blowhole",
-      "score": 87,
-      "why": "Mid/high cloud 38%, low cloud 16% here / 16% on the horizon, clearing after rain",
-      "sent": 1793996822879
     }
   ],
   "keepalive": 1794935047678
