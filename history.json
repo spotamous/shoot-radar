@@ -1,14 +1,54 @@
 {
   "entries": [
     {
+      "id": "mount-william-he8i|fog|2026-12-11",
+      "t": 1796929333000,
+      "key": "fog",
+      "locId": "mount-william-he8i",
+      "loc": "Mount William",
+      "score": 80,
+      "why": "Visibility 3.5 km, humidity 99%, wind 6 km/h around 4:02am",
+      "sent": 1796677252039
+    },
+    {
+      "id": "mount-mckay-eta1|sunrise|2026-12-11",
+      "t": 1796928284000,
+      "key": "sunrise",
+      "locId": "mount-mckay-eta1",
+      "loc": "Mount McKay",
+      "score": 100,
+      "why": "Mid/high cloud 32%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796677252039
+    },
+    {
+      "id": "mount-donna-buang-x8z6|sunset|2026-12-10",
+      "t": 1796895061000,
+      "key": "sunset",
+      "locId": "mount-donna-buang-x8z6",
+      "loc": "Mount Donna Buang",
+      "score": 91,
+      "why": "Mid/high cloud 36%, low cloud 5% here / 13% on the horizon",
+      "sent": 1796677252039
+    },
+    {
       "id": "cathedral-abnm|fog|2026-12-10",
       "t": 1796842150000,
       "key": "fog",
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
-      "score": 99,
-      "why": "Visibility 460 m, humidity 100%, wind 6 km/h around 5:49am",
+      "score": 77,
+      "why": "Visibility 10.8 km, humidity 99%, wind 5 km/h around 4:49am",
       "sent": 1796606954663
+    },
+    {
+      "id": "mount-buffalo-664r|sunrise|2026-12-10",
+      "t": 1796842020000,
+      "key": "sunrise",
+      "locId": "mount-buffalo-664r",
+      "loc": "Mount Buffalo",
+      "score": 78,
+      "why": "Mid/high cloud 28%, low cloud 7% here / 10% on the horizon",
+      "sent": 1796677252039
     },
     {
       "id": "mount-mckay-eta1|fog|2026-12-10",
@@ -31,14 +71,34 @@
       "sent": 1796606954663
     },
     {
+      "id": "albert-park-i4kh|sunset|2026-12-09",
+      "t": 1796808811000,
+      "key": "sunset",
+      "locId": "albert-park-i4kh",
+      "loc": "Albert Park",
+      "score": 89,
+      "why": "Mid/high cloud 67%, low cloud 25% here / 5% on the horizon",
+      "sent": 1796677252039
+    },
+    {
       "id": "mount-mckay-eta1|sunset|2026-12-09",
       "t": 1796808081000,
       "key": "sunset",
       "locId": "mount-mckay-eta1",
       "loc": "Mount McKay",
-      "score": 75,
-      "why": "Mid/high cloud 26%, low cloud 2% here / 5% on the horizon",
+      "score": 99,
+      "why": "Mid/high cloud 40%, low cloud 1% here / 2% on the horizon",
       "sent": 1796606954663
+    },
+    {
+      "id": "mount-william-he8i|sunrise|2026-12-09",
+      "t": 1796756522000,
+      "key": "sunrise",
+      "locId": "mount-william-he8i",
+      "loc": "Mount William",
+      "score": 67,
+      "why": "Mid/high cloud 69%, low cloud 18% here / 41% on the horizon",
+      "sent": 1796677252039
     },
     {
       "id": "taggerty-river-mjcs|fog|2026-12-09",
@@ -86,8 +146,8 @@
       "key": "sunset",
       "locId": "albert-park-i4kh",
       "loc": "Albert Park",
-      "score": 95,
-      "why": "Mid/high cloud 70%, low cloud 1% here / 7% on the horizon",
+      "score": 71,
+      "why": "Mid/high cloud 82%, low cloud 2% here / 0% on the horizon",
       "sent": 1796488534214
     },
     {
@@ -99,6 +159,16 @@
       "score": 65,
       "why": "Mid/high cloud 78%, low cloud 2% here / 24% on the horizon",
       "sent": 1796606954663
+    },
+    {
+      "id": "mount-donna-buang-x8z6|sunset|2026-12-08",
+      "t": 1796722166000,
+      "key": "sunset",
+      "locId": "mount-donna-buang-x8z6",
+      "loc": "Mount Donna Buang",
+      "score": 65,
+      "why": "Mid/high cloud 84%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796677252039
     },
     {
       "id": "mount-buffalo-664r|sunset|2026-12-08",
@@ -4929,76 +4999,6 @@
       "score": 93,
       "why": "Mid/high cloud 62%, low cloud 15% here / 0% on the horizon",
       "sent": 1793996822879
-    },
-    {
-      "id": "mount-william-he8i|sunrise|2026-11-09",
-      "t": 1794165347000,
-      "key": "sunrise",
-      "locId": "mount-william-he8i",
-      "loc": "Mount William",
-      "score": 100,
-      "why": "Mid/high cloud 40%, low cloud 0% here / 0% on the horizon",
-      "sent": 1793910480474
-    },
-    {
-      "id": "albert-park-i4kh|fog|2026-11-09",
-      "t": 1794164735000,
-      "key": "fog",
-      "locId": "albert-park-i4kh",
-      "loc": "Albert Park",
-      "score": 80,
-      "why": "Visibility 23.2 km, humidity 97%, wind 3 km/h around 6:05am",
-      "sent": 1793954142084
-    },
-    {
-      "id": "cathedral-abnm|fog|2026-11-09",
-      "t": 1794164579000,
-      "key": "fog",
-      "locId": "cathedral-abnm",
-      "loc": "Cathedral Ranges",
-      "score": 80,
-      "why": "Visibility 28.8 km, humidity 97%, wind 5 km/h around 5:02am",
-      "sent": 1793910480474
-    },
-    {
-      "id": "mount-mckay-eta1|fog|2026-11-09",
-      "t": 1794164276000,
-      "key": "fog",
-      "locId": "mount-mckay-eta1",
-      "loc": "Mount McKay",
-      "score": 85,
-      "why": "Visibility 600 m, humidity 98%, wind 8 km/h around 2:57am",
-      "sent": 1793910480474
-    },
-    {
-      "id": "cape-schanck|milkyway|2026-11-08",
-      "t": 1794135600000,
-      "key": "milkyway",
-      "locId": "cape-schanck",
-      "loc": "Cape Schanck (Pulpit Rock)",
-      "score": 83,
-      "why": "7 h dark, moonless, ≤20% cloud from 10:00pm; core up from 10:00pm (New moon, 1% lit)",
-      "sent": 1793910480474
-    },
-    {
-      "id": "cape-woolamai|milkyway|2026-11-08",
-      "t": 1794135600000,
-      "key": "milkyway",
-      "locId": "cape-woolamai",
-      "loc": "Cape Woolamai (The Pinnacles)",
-      "score": 83,
-      "why": "7 h dark, moonless, ≤20% cloud from 10:00pm; core up from 10:00pm (New moon, 1% lit)",
-      "sent": 1793910480474
-    },
-    {
-      "id": "port-campbell-national-park-3e78|milkyway|2026-11-08",
-      "t": 1794135600000,
-      "key": "milkyway",
-      "locId": "port-campbell-national-park-3e78",
-      "loc": "Port Campbell National Park",
-      "score": 83,
-      "why": "5 h dark, moonless, ≤20% cloud from 10:00pm; core up from 10:00pm (New moon, 1% lit)",
-      "sent": 1793910480474
     }
   ],
   "keepalive": 1794935047678
