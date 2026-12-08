@@ -6,9 +6,29 @@
       "key": "fog",
       "locId": "mount-william-he8i",
       "loc": "Mount William",
-      "score": 80,
-      "why": "Visibility 3.5 km, humidity 99%, wind 6 km/h around 4:02am",
+      "score": 91,
+      "why": "Visibility 260 m, humidity 100%, wind 3 km/h around 6:02am",
       "sent": 1796677252039
+    },
+    {
+      "id": "albert-park-i4kh|sunrise|2026-12-11",
+      "t": 1796928694000,
+      "key": "sunrise",
+      "locId": "albert-park-i4kh",
+      "loc": "Albert Park",
+      "score": 71,
+      "why": "Mid/high cloud 34%, low cloud 59% here / 37% on the horizon",
+      "sent": 1796711583057
+    },
+    {
+      "id": "mount-buffalo-664r|sunrise|2026-12-11",
+      "t": 1796928427000,
+      "key": "sunrise",
+      "locId": "mount-buffalo-664r",
+      "loc": "Mount Buffalo",
+      "score": 100,
+      "why": "Mid/high cloud 41%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796711583057
     },
     {
       "id": "mount-mckay-eta1|sunrise|2026-12-11",
@@ -31,13 +51,23 @@
       "sent": 1796677252039
     },
     {
+      "id": "cathedral-abnm|sunset|2026-12-10",
+      "t": 1796894997000,
+      "key": "sunset",
+      "locId": "cathedral-abnm",
+      "loc": "Cathedral Ranges",
+      "score": 100,
+      "why": "Mid/high cloud 45%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796711583057
+    },
+    {
       "id": "cathedral-abnm|fog|2026-12-10",
       "t": 1796842150000,
       "key": "fog",
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
-      "score": 77,
-      "why": "Visibility 10.8 km, humidity 99%, wind 5 km/h around 4:49am",
+      "score": 78,
+      "why": "Visibility 9.7 km, humidity 97%, wind 6 km/h around 4:49am",
       "sent": 1796606954663
     },
     {
@@ -61,14 +91,34 @@
       "sent": 1796606954663
     },
     {
+      "id": "mepunga-77d3|sunset|2026-12-09",
+      "t": 1796809466000,
+      "key": "sunset",
+      "locId": "mepunga-77d3",
+      "loc": "Childers Cove",
+      "score": 60,
+      "why": "Mid/high cloud 35%, low cloud 45% here / 33% on the horizon, 44% rain chance",
+      "sent": 1796711583057
+    },
+    {
       "id": "portsea-2rdc|sunset|2026-12-09",
       "t": 1796808939000,
       "key": "sunset",
       "locId": "portsea-2rdc",
       "loc": "Portsea",
-      "score": 62,
-      "why": "Mid/high cloud 29%, low cloud 42% here / 37% on the horizon",
+      "score": 95,
+      "why": "Mid/high cloud 45%, low cloud 32% here / 20% on the horizon, clearing after rain",
       "sent": 1796606954663
+    },
+    {
+      "id": "gunnamatta|sunset|2026-12-09",
+      "t": 1796808939000,
+      "key": "sunset",
+      "locId": "gunnamatta",
+      "loc": "Gunnamatta Beach",
+      "score": 77,
+      "why": "Mid/high cloud 45%, low cloud 32% here / 37% on the horizon, clearing after rain",
+      "sent": 1796711583057
     },
     {
       "id": "albert-park-i4kh|sunset|2026-12-09",
@@ -76,9 +126,19 @@
       "key": "sunset",
       "locId": "albert-park-i4kh",
       "loc": "Albert Park",
-      "score": 89,
-      "why": "Mid/high cloud 67%, low cloud 25% here / 5% on the horizon",
+      "score": 76,
+      "why": "Mid/high cloud 27%, low cloud 9% here / 9% on the horizon",
       "sent": 1796677252039
+    },
+    {
+      "id": "rowville-xpvw|sunset|2026-12-09",
+      "t": 1796808771000,
+      "key": "sunset",
+      "locId": "rowville-xpvw",
+      "loc": "Rowville",
+      "score": 84,
+      "why": "Mid/high cloud 65%, low cloud 24% here / 20% on the horizon",
+      "sent": 1796711583057
     },
     {
       "id": "mount-mckay-eta1|sunset|2026-12-09",
@@ -141,13 +201,23 @@
       "sent": 1796606954663
     },
     {
+      "id": "cape-schanck|sunset|2026-12-08",
+      "t": 1796722485000,
+      "key": "sunset",
+      "locId": "cape-schanck",
+      "loc": "Cape Schanck (Pulpit Rock)",
+      "score": 64,
+      "why": "Mid/high cloud 76%, low cloud 38% here / 31% on the horizon",
+      "sent": 1796711583057
+    },
+    {
       "id": "albert-park-i4kh|sunset|2026-12-08",
       "t": 1796722363000,
       "key": "sunset",
       "locId": "albert-park-i4kh",
       "loc": "Albert Park",
-      "score": 71,
-      "why": "Mid/high cloud 82%, low cloud 2% here / 0% on the horizon",
+      "score": 78,
+      "why": "Mid/high cloud 78%, low cloud 9% here / 0% on the horizon",
       "sent": 1796488534214
     },
     {
@@ -4928,76 +4998,6 @@
       "loc": "Flinders Blowhole",
       "score": 65,
       "why": "Mid/high cloud 84%, low cloud 0% here / 0% on the horizon",
-      "sent": 1793996822879
-    },
-    {
-      "id": "albert-park-i4kh|sunset|2026-11-09",
-      "t": 1794214990000,
-      "key": "sunset",
-      "locId": "albert-park-i4kh",
-      "loc": "Albert Park",
-      "score": 100,
-      "why": "Mid/high cloud 38%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794040066789
-    },
-    {
-      "id": "cape-woolamai|sunset|2026-11-09",
-      "t": 1794214958000,
-      "key": "sunset",
-      "locId": "cape-woolamai",
-      "loc": "Cape Woolamai (The Pinnacles)",
-      "score": 64,
-      "why": "Mid/high cloud 22%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794168984514
-    },
-    {
-      "id": "rowville-xpvw|sunset|2026-11-09",
-      "t": 1794214943000,
-      "key": "sunset",
-      "locId": "rowville-xpvw",
-      "loc": "Rowville",
-      "score": 77,
-      "why": "Mid/high cloud 26%, low cloud 0% here / 0% on the horizon",
-      "sent": 1793996822879
-    },
-    {
-      "id": "mount-donna-buang-x8z6|sunset|2026-11-09",
-      "t": 1794214796000,
-      "key": "sunset",
-      "locId": "mount-donna-buang-x8z6",
-      "loc": "Mount Donna Buang",
-      "score": 100,
-      "why": "Mid/high cloud 31%, low cloud 0% here / 0% on the horizon",
-      "sent": 1793996822879
-    },
-    {
-      "id": "cathedral-abnm|sunset|2026-11-09",
-      "t": 1794214747000,
-      "key": "sunset",
-      "locId": "cathedral-abnm",
-      "loc": "Cathedral Ranges",
-      "score": 64,
-      "why": "Mid/high cloud 22%, low cloud 2% here / 0% on the horizon",
-      "sent": 1794040066789
-    },
-    {
-      "id": "mount-buffalo-664r|sunset|2026-11-09",
-      "t": 1794214430000,
-      "key": "sunset",
-      "locId": "mount-buffalo-664r",
-      "loc": "Mount Buffalo",
-      "score": 70,
-      "why": "Mid/high cloud 24%, low cloud 2% here / 0% on the horizon",
-      "sent": 1794040066789
-    },
-    {
-      "id": "mount-mckay-eta1|sunset|2026-11-09",
-      "t": 1794214307000,
-      "key": "sunset",
-      "locId": "mount-mckay-eta1",
-      "loc": "Mount McKay",
-      "score": 93,
-      "why": "Mid/high cloud 62%, low cloud 15% here / 0% on the horizon",
       "sent": 1793996822879
     }
   ],
