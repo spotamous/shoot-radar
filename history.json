@@ -1,13 +1,23 @@
 {
   "entries": [
     {
+      "id": "mount-buffalo-664r|sunset|2026-12-11",
+      "t": 1796981093000,
+      "key": "sunset",
+      "locId": "mount-buffalo-664r",
+      "loc": "Mount Buffalo",
+      "score": 65,
+      "why": "Mid/high cloud 84%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796759216650
+    },
+    {
       "id": "mount-william-he8i|fog|2026-12-11",
       "t": 1796929333000,
       "key": "fog",
       "locId": "mount-william-he8i",
       "loc": "Mount William",
-      "score": 91,
-      "why": "Visibility 260 m, humidity 100%, wind 3 km/h around 6:02am",
+      "score": 78,
+      "why": "Visibility 4.1 km, humidity 99%, wind 6 km/h around 3:02am",
       "sent": 1796677252039
     },
     {
@@ -19,6 +29,26 @@
       "score": 71,
       "why": "Mid/high cloud 34%, low cloud 59% here / 37% on the horizon",
       "sent": 1796711583057
+    },
+    {
+      "id": "taggerty-river-mjcs|fog|2026-12-11",
+      "t": 1796928588000,
+      "key": "fog",
+      "locId": "taggerty-river-mjcs",
+      "loc": "Taggerty River",
+      "score": 80,
+      "why": "Visibility 21.1 km, humidity 98%, wind 3 km/h around 5:49am",
+      "sent": 1796759216650
+    },
+    {
+      "id": "cathedral-abnm|fog|2026-12-11",
+      "t": 1796928556000,
+      "key": "fog",
+      "locId": "cathedral-abnm",
+      "loc": "Cathedral Ranges",
+      "score": 85,
+      "why": "Visibility 700 m, humidity 97%, wind 10 km/h around 5:49am",
+      "sent": 1796759216650
     },
     {
       "id": "mount-buffalo-664r|sunrise|2026-12-11",
@@ -56,8 +86,8 @@
       "key": "sunset",
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
-      "score": 100,
-      "why": "Mid/high cloud 45%, low cloud 0% here / 0% on the horizon",
+      "score": 80,
+      "why": "Mid/high cloud 27%, low cloud 0% here / 0% on the horizon",
       "sent": 1796711583057
     },
     {
@@ -76,8 +106,8 @@
       "key": "sunrise",
       "locId": "mount-buffalo-664r",
       "loc": "Mount Buffalo",
-      "score": 78,
-      "why": "Mid/high cloud 28%, low cloud 7% here / 10% on the horizon",
+      "score": 97,
+      "why": "Mid/high cloud 32%, low cloud 6% here / 4% on the horizon",
       "sent": 1796677252039
     },
     {
@@ -96,8 +126,8 @@
       "key": "sunset",
       "locId": "mepunga-77d3",
       "loc": "Childers Cove",
-      "score": 60,
-      "why": "Mid/high cloud 35%, low cloud 45% here / 33% on the horizon, 44% rain chance",
+      "score": 61,
+      "why": "Mid/high cloud 44%, low cloud 45% here / 23% on the horizon, 50% rain chance",
       "sent": 1796711583057
     },
     {
@@ -126,8 +156,8 @@
       "key": "sunset",
       "locId": "albert-park-i4kh",
       "loc": "Albert Park",
-      "score": 76,
-      "why": "Mid/high cloud 27%, low cloud 9% here / 9% on the horizon",
+      "score": 61,
+      "why": "Mid/high cloud 24%, low cloud 29% here / 10% on the horizon",
       "sent": 1796677252039
     },
     {
@@ -4968,36 +4998,6 @@
       "loc": "Gunnamatta Beach",
       "score": 72,
       "why": "Mid/high cloud 24%, low cloud 0% here / 0% on the horizon",
-      "sent": 1793996822879
-    },
-    {
-      "id": "portsea-2rdc|sunset|2026-11-09",
-      "t": 1794215084000,
-      "key": "sunset",
-      "locId": "portsea-2rdc",
-      "loc": "Portsea",
-      "score": 72,
-      "why": "Mid/high cloud 24%, low cloud 0% here / 0% on the horizon",
-      "sent": 1793996822879
-    },
-    {
-      "id": "cape-schanck|sunset|2026-11-09",
-      "t": 1794215075000,
-      "key": "sunset",
-      "locId": "cape-schanck",
-      "loc": "Cape Schanck (Pulpit Rock)",
-      "score": 65,
-      "why": "Mid/high cloud 84%, low cloud 0% here / 0% on the horizon",
-      "sent": 1793996822879
-    },
-    {
-      "id": "flinders-blowhole|sunset|2026-11-09",
-      "t": 1794215075000,
-      "key": "sunset",
-      "locId": "flinders-blowhole",
-      "loc": "Flinders Blowhole",
-      "score": 65,
-      "why": "Mid/high cloud 84%, low cloud 0% here / 0% on the horizon",
       "sent": 1793996822879
     }
   ],
