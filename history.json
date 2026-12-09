@@ -1,13 +1,143 @@
 {
   "entries": [
     {
+      "id": "mount-william-he8i|sunrise|2026-12-13",
+      "t": 1797102153000,
+      "key": "sunrise",
+      "locId": "mount-william-he8i",
+      "loc": "Mount William",
+      "score": 76,
+      "why": "Mid/high cloud 26%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796856334658
+    },
+    {
+      "id": "mepunga-77d3|sunrise|2026-12-13",
+      "t": 1797101940000,
+      "key": "sunrise",
+      "locId": "mepunga-77d3",
+      "loc": "Childers Cove",
+      "score": 64,
+      "why": "Mid/high cloud 84%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796856334658
+    },
+    {
+      "id": "port-campbell-national-park-3e78|sunrise|2026-12-13",
+      "t": 1797101821000,
+      "key": "sunrise",
+      "locId": "port-campbell-national-park-3e78",
+      "loc": "Port Campbell National Park",
+      "score": 65,
+      "why": "Mid/high cloud 84%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796856334658
+    },
+    {
+      "id": "albert-park-i4kh|sunrise|2026-12-13",
+      "t": 1797101513000,
+      "key": "sunrise",
+      "locId": "albert-park-i4kh",
+      "loc": "Albert Park",
+      "score": 100,
+      "why": "Mid/high cloud 54%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796856334658
+    },
+    {
+      "id": "rowville-xpvw|sunrise|2026-12-13",
+      "t": 1797101424000,
+      "key": "sunrise",
+      "locId": "rowville-xpvw",
+      "loc": "Rowville",
+      "score": 100,
+      "why": "Mid/high cloud 39%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796856334658
+    },
+    {
+      "id": "gunnamatta|sunrise|2026-12-13",
+      "t": 1797101413000,
+      "key": "sunrise",
+      "locId": "gunnamatta",
+      "loc": "Gunnamatta Beach",
+      "score": 100,
+      "why": "Mid/high cloud 36%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796856334658
+    },
+    {
+      "id": "portsea-2rdc|sunrise|2026-12-13",
+      "t": 1797101413000,
+      "key": "sunrise",
+      "locId": "portsea-2rdc",
+      "loc": "Portsea",
+      "score": 100,
+      "why": "Mid/high cloud 36%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796856334658
+    },
+    {
+      "id": "cape-schanck|sunrise|2026-12-13",
+      "t": 1797101383000,
+      "key": "sunrise",
+      "locId": "cape-schanck",
+      "loc": "Cape Schanck (Pulpit Rock)",
+      "score": 100,
+      "why": "Mid/high cloud 37%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796856334658
+    },
+    {
+      "id": "cathedral-abnm|sunrise|2026-12-13",
+      "t": 1797101376000,
+      "key": "sunrise",
+      "locId": "cathedral-abnm",
+      "loc": "Cathedral Ranges",
+      "score": 65,
+      "why": "Mid/high cloud 84%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796856334658
+    },
+    {
+      "id": "cape-woolamai|sunrise|2026-12-13",
+      "t": 1797101266000,
+      "key": "sunrise",
+      "locId": "cape-woolamai",
+      "loc": "Cape Woolamai (The Pinnacles)",
+      "score": 100,
+      "why": "Mid/high cloud 41%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796856334658
+    },
+    {
+      "id": "mount-buffalo-664r|sunrise|2026-12-13",
+      "t": 1797101248000,
+      "key": "sunrise",
+      "locId": "mount-buffalo-664r",
+      "loc": "Mount Buffalo",
+      "score": 74,
+      "why": "Mid/high cloud 25%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796856334658
+    },
+    {
+      "id": "mount-buffalo-664r|sunrise|2026-12-12",
+      "t": 1797014836000,
+      "key": "sunrise",
+      "locId": "mount-buffalo-664r",
+      "loc": "Mount Buffalo",
+      "score": 82,
+      "why": "Mid/high cloud 77%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796856334658
+    },
+    {
+      "id": "cathedral-abnm|sunset|2026-12-11",
+      "t": 1796981443000,
+      "key": "sunset",
+      "locId": "cathedral-abnm",
+      "loc": "Cathedral Ranges",
+      "score": 85,
+      "why": "Mid/high cloud 76%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796856334658
+    },
+    {
       "id": "mount-buffalo-664r|sunset|2026-12-11",
       "t": 1796981093000,
       "key": "sunset",
       "locId": "mount-buffalo-664r",
       "loc": "Mount Buffalo",
-      "score": 65,
-      "why": "Mid/high cloud 84%, low cloud 0% here / 0% on the horizon",
+      "score": 80,
+      "why": "Mid/high cloud 78%, low cloud 0% here / 0% on the horizon",
       "sent": 1796759216650
     },
     {
@@ -16,8 +146,8 @@
       "key": "sunset",
       "locId": "mount-mckay-eta1",
       "loc": "Mount McKay",
-      "score": 75,
-      "why": "Mid/high cloud 80%, low cloud 0% here / 0% on the horizon",
+      "score": 100,
+      "why": "Mid/high cloud 64%, low cloud 0% here / 0% on the horizon",
       "sent": 1796789916940
     },
     {
@@ -26,8 +156,8 @@
       "key": "fog",
       "locId": "mount-william-he8i",
       "loc": "Mount William",
-      "score": 79,
-      "why": "Visibility 980 m, humidity 100%, wind 7 km/h around 5:02am",
+      "score": 68,
+      "why": "Visibility 6.5 km, humidity 98%, wind 5 km/h around 3:02am",
       "sent": 1796677252039
     },
     {
@@ -56,8 +186,8 @@
       "key": "fog",
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
-      "score": 97,
-      "why": "Visibility 500 m, humidity 93%, wind 10 km/h around 5:49am",
+      "score": 100,
+      "why": "Visibility 500 m, humidity 98%, wind 10 km/h around 4:49am",
       "sent": 1796759216650
     },
     {
@@ -96,9 +226,19 @@
       "key": "sunset",
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
-      "score": 80,
-      "why": "Mid/high cloud 27%, low cloud 0% here / 0% on the horizon",
+      "score": 77,
+      "why": "Mid/high cloud 26%, low cloud 0% here / 1% on the horizon",
       "sent": 1796711583057
+    },
+    {
+      "id": "mount-buffalo-664r|sunset|2026-12-10",
+      "t": 1796894648000,
+      "key": "sunset",
+      "locId": "mount-buffalo-664r",
+      "loc": "Mount Buffalo",
+      "score": 64,
+      "why": "Mid/high cloud 22%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796856334658
     },
     {
       "id": "cathedral-abnm|fog|2026-12-10",
@@ -4859,146 +4999,6 @@
       "score": 74,
       "why": "Mid/high cloud 80%, low cloud 0% here / 0% on the horizon; low tide falling (low wanted)",
       "sent": 1794040066789
-    },
-    {
-      "id": "cathedral-abnm|sunrise|2026-11-10",
-      "t": 1794250924000,
-      "key": "sunrise",
-      "locId": "cathedral-abnm",
-      "loc": "Cathedral Ranges",
-      "score": 99,
-      "why": "Mid/high cloud 38%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794040066789
-    },
-    {
-      "id": "mount-donna-buang-x8z6|sunrise|2026-11-10",
-      "t": 1794250904000,
-      "key": "sunrise",
-      "locId": "mount-donna-buang-x8z6",
-      "loc": "Mount Donna Buang",
-      "score": 99,
-      "why": "Mid/high cloud 42%, low cloud 0% here / 1% on the horizon",
-      "sent": 1794040066789
-    },
-    {
-      "id": "cape-woolamai|sunrise|2026-11-10",
-      "t": 1794250870000,
-      "key": "sunrise",
-      "locId": "cape-woolamai",
-      "loc": "Cape Woolamai (The Pinnacles)",
-      "score": 100,
-      "why": "Mid/high cloud 37%, low cloud 0% here / 0% on the horizon",
-      "sent": 1793996822879
-    },
-    {
-      "id": "mount-buffalo-664r|sunrise|2026-11-10",
-      "t": 1794250762000,
-      "key": "sunrise",
-      "locId": "mount-buffalo-664r",
-      "loc": "Mount Buffalo",
-      "score": 100,
-      "why": "Mid/high cloud 46%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794040066789
-    },
-    {
-      "id": "mount-mckay-eta1|sunrise|2026-11-10",
-      "t": 1794250622000,
-      "key": "sunrise",
-      "locId": "mount-mckay-eta1",
-      "loc": "Mount McKay",
-      "score": 100,
-      "why": "Mid/high cloud 40%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794040066789
-    },
-    {
-      "id": "cape-woolamai|aurora|2026-11-10",
-      "t": 1794240000000,
-      "key": "aurora",
-      "locId": "cape-woolamai",
-      "loc": "Cape Woolamai (The Pinnacles)",
-      "score": 44,
-      "why": "NOAA Kp 5.0 forecast around 3:00am, 2% cloud to the south",
-      "sent": 1794040066789
-    },
-    {
-      "id": "cape-schanck|aurora|2026-11-10",
-      "t": 1794240000000,
-      "key": "aurora",
-      "locId": "cape-schanck",
-      "loc": "Cape Schanck (Pulpit Rock)",
-      "score": 43,
-      "why": "NOAA Kp 5.0 forecast around 3:00am, 1% cloud to the south",
-      "sent": 1794040066789
-    },
-    {
-      "id": "cape-schanck|milkyway|2026-11-10",
-      "t": 1794229200000,
-      "key": "milkyway",
-      "locId": "cape-schanck",
-      "loc": "Cape Schanck (Pulpit Rock)",
-      "score": 65,
-      "why": "5 h dark, moonless, ≤20% cloud from 12:00am; core below horizon (New moon, 0% lit)",
-      "sent": 1794126441007
-    },
-    {
-      "id": "cape-schanck|milkyway|2026-11-09",
-      "t": 1794225600000,
-      "key": "milkyway",
-      "locId": "cape-schanck",
-      "loc": "Cape Schanck (Pulpit Rock)",
-      "score": 65,
-      "why": "5 h dark, moonless, ≤20% cloud from 11:00pm; core below horizon (New moon, 0% lit)",
-      "sent": 1794040066789
-    },
-    {
-      "id": "cape-woolamai|milkyway|2026-11-09",
-      "t": 1794225600000,
-      "key": "milkyway",
-      "locId": "cape-woolamai",
-      "loc": "Cape Woolamai (The Pinnacles)",
-      "score": 65,
-      "why": "6 h dark, moonless, ≤20% cloud from 11:00pm; core below horizon (New moon, 0% lit)",
-      "sent": 1794082464128
-    },
-    {
-      "id": "port-campbell-national-park-3e78|milkyway|2026-11-09",
-      "t": 1794222000000,
-      "key": "milkyway",
-      "locId": "port-campbell-national-park-3e78",
-      "loc": "Port Campbell National Park",
-      "score": 83,
-      "why": "5 h dark, moonless, ≤20% cloud from 10:00pm; core up from 10:00pm (New moon, 0% lit)",
-      "sent": 1794040066789
-    },
-    {
-      "id": "mepunga-77d3|milkyway|2026-11-09",
-      "t": 1794222000000,
-      "key": "milkyway",
-      "locId": "mepunga-77d3",
-      "loc": "Childers Cove",
-      "score": 83,
-      "why": "5 h dark, moonless, ≤20% cloud from 10:00pm; core up from 10:00pm (New moon, 0% lit)",
-      "sent": 1794040066789
-    },
-    {
-      "id": "mepunga-77d3|sunset|2026-11-09",
-      "t": 1794215611000,
-      "key": "sunset",
-      "locId": "mepunga-77d3",
-      "loc": "Childers Cove",
-      "score": 99,
-      "why": "Mid/high cloud 71%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794082464128
-    },
-    {
-      "id": "port-campbell-national-park-3e78|sunset|2026-11-09",
-      "t": 1794215557000,
-      "key": "sunset",
-      "locId": "port-campbell-national-park-3e78",
-      "loc": "Port Campbell National Park",
-      "score": 61,
-      "why": "Mid/high cloud 86%, low cloud 0% here / 0% on the horizon",
-      "sent": 1793996822879
     }
   ],
   "keepalive": 1794935047678
