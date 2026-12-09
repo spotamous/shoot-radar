@@ -11,13 +11,23 @@
       "sent": 1796759216650
     },
     {
+      "id": "mount-mckay-eta1|sunset|2026-12-11",
+      "t": 1796980974000,
+      "key": "sunset",
+      "locId": "mount-mckay-eta1",
+      "loc": "Mount McKay",
+      "score": 75,
+      "why": "Mid/high cloud 80%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796789916940
+    },
+    {
       "id": "mount-william-he8i|fog|2026-12-11",
       "t": 1796929333000,
       "key": "fog",
       "locId": "mount-william-he8i",
       "loc": "Mount William",
-      "score": 78,
-      "why": "Visibility 4.1 km, humidity 99%, wind 6 km/h around 3:02am",
+      "score": 79,
+      "why": "Visibility 980 m, humidity 100%, wind 7 km/h around 5:02am",
       "sent": 1796677252039
     },
     {
@@ -46,8 +56,8 @@
       "key": "fog",
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
-      "score": 85,
-      "why": "Visibility 700 m, humidity 97%, wind 10 km/h around 5:49am",
+      "score": 97,
+      "why": "Visibility 500 m, humidity 93%, wind 10 km/h around 5:49am",
       "sent": 1796759216650
     },
     {
@@ -156,8 +166,8 @@
       "key": "sunset",
       "locId": "albert-park-i4kh",
       "loc": "Albert Park",
-      "score": 61,
-      "why": "Mid/high cloud 24%, low cloud 29% here / 10% on the horizon",
+      "score": 83,
+      "why": "Mid/high cloud 48%, low cloud 35% here / 20% on the horizon",
       "sent": 1796677252039
     },
     {
@@ -167,8 +177,18 @@
       "locId": "rowville-xpvw",
       "loc": "Rowville",
       "score": 84,
-      "why": "Mid/high cloud 65%, low cloud 24% here / 20% on the horizon",
+      "why": "Mid/high cloud 47%, low cloud 34% here / 20% on the horizon",
       "sent": 1796711583057
+    },
+    {
+      "id": "mount-buffalo-664r|sunset|2026-12-09",
+      "t": 1796808201000,
+      "key": "sunset",
+      "locId": "mount-buffalo-664r",
+      "loc": "Mount Buffalo",
+      "score": 68,
+      "why": "Mid/high cloud 24%, low cloud 1% here / 5% on the horizon",
+      "sent": 1796789916940
     },
     {
       "id": "mount-mckay-eta1|sunset|2026-12-09",
@@ -4978,26 +4998,6 @@
       "loc": "Port Campbell National Park",
       "score": 61,
       "why": "Mid/high cloud 86%, low cloud 0% here / 0% on the horizon",
-      "sent": 1793996822879
-    },
-    {
-      "id": "mount-william-he8i|sunset|2026-11-09",
-      "t": 1794215481000,
-      "key": "sunset",
-      "locId": "mount-william-he8i",
-      "loc": "Mount William",
-      "score": 100,
-      "why": "Mid/high cloud 59%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794082464128
-    },
-    {
-      "id": "gunnamatta|sunset|2026-11-09",
-      "t": 1794215084000,
-      "key": "sunset",
-      "locId": "gunnamatta",
-      "loc": "Gunnamatta Beach",
-      "score": 72,
-      "why": "Mid/high cloud 24%, low cloud 0% here / 0% on the horizon",
       "sent": 1793996822879
     }
   ],
