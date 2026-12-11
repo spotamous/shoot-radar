@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "id": "mount-william-he8i|fog|2026-12-14",
+      "t": 1797188566000,
+      "key": "fog",
+      "locId": "mount-william-he8i",
+      "loc": "Mount William",
+      "score": 85,
+      "why": "Visibility 740 m, humidity 99%, wind 8 km/h around 6:02am",
+      "sent": 1796949653520
+    },
+    {
       "id": "cathedral-abnm|storm|2026-12-13",
       "t": 1797145200000,
       "key": "storm",
@@ -46,8 +56,8 @@
       "key": "sunrise",
       "locId": "port-campbell-national-park-3e78",
       "loc": "Port Campbell National Park",
-      "score": 65,
-      "why": "Mid/high cloud 84%, low cloud 0% here / 0% on the horizon",
+      "score": 73,
+      "why": "Mid/high cloud 79%, low cloud 0% here / 0% on the horizon",
       "sent": 1796856334658
     },
     {
@@ -76,8 +86,8 @@
       "key": "sunrise",
       "locId": "gunnamatta",
       "loc": "Gunnamatta Beach",
-      "score": 100,
-      "why": "Mid/high cloud 54%, low cloud 0% here / 0% on the horizon",
+      "score": 65,
+      "why": "Mid/high cloud 84%, low cloud 0% here / 0% on the horizon",
       "sent": 1796856334658
     },
     {
@@ -86,8 +96,8 @@
       "key": "sunrise",
       "locId": "portsea-2rdc",
       "loc": "Portsea",
-      "score": 99,
-      "why": "Mid/high cloud 54%, low cloud 0% here / 0% on the horizon",
+      "score": 63,
+      "why": "Mid/high cloud 84%, low cloud 0% here / 0% on the horizon",
       "sent": 1796856334658
     },
     {
@@ -96,8 +106,8 @@
       "key": "sunrise",
       "locId": "cape-schanck",
       "loc": "Cape Schanck (Pulpit Rock)",
-      "score": 100,
-      "why": "Mid/high cloud 68%, low cloud 0% here / 0% on the horizon",
+      "score": 72,
+      "why": "Mid/high cloud 81%, low cloud 0% here / 0% on the horizon",
       "sent": 1796856334658
     },
     {
@@ -106,8 +116,8 @@
       "key": "sunrise",
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
-      "score": 65,
-      "why": "Mid/high cloud 84%, low cloud 0% here / 0% on the horizon",
+      "score": 100,
+      "why": "Mid/high cloud 33%, low cloud 0% here / 0% on the horizon",
       "sent": 1796856334658
     },
     {
@@ -127,7 +137,7 @@
       "locId": "cape-woolamai",
       "loc": "Cape Woolamai (The Pinnacles)",
       "score": 100,
-      "why": "Mid/high cloud 55%, low cloud 0% here / 0% on the horizon",
+      "why": "Mid/high cloud 47%, low cloud 0% here / 0% on the horizon",
       "sent": 1796856334658
     },
     {
@@ -201,13 +211,23 @@
       "sent": 1796891701395
     },
     {
+      "id": "mepunga-77d3|sunset|2026-12-11",
+      "t": 1796982361000,
+      "key": "sunset",
+      "locId": "mepunga-77d3",
+      "loc": "Childers Cove",
+      "score": 65,
+      "why": "Mid/high cloud 84%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796949653520
+    },
+    {
       "id": "port-campbell-national-park-3e78|sunset|2026-12-11",
       "t": 1796982318000,
       "key": "sunset",
       "locId": "port-campbell-national-park-3e78",
       "loc": "Port Campbell National Park",
-      "score": 60,
-      "why": "Mid/high cloud 86%, low cloud 0% here / 0% on the horizon",
+      "score": 100,
+      "why": "Mid/high cloud 36%, low cloud 0% here / 0% on the horizon",
       "sent": 1796891701395
     },
     {
@@ -266,8 +286,8 @@
       "key": "sunset",
       "locId": "albert-park-i4kh",
       "loc": "Albert Park",
-      "score": 100,
-      "why": "Mid/high cloud 63%, low cloud 0% here / 0% on the horizon",
+      "score": 82,
+      "why": "Mid/high cloud 77%, low cloud 0% here / 0% on the horizon",
       "sent": 1796891701395
     },
     {
@@ -281,13 +301,23 @@
       "sent": 1796891701395
     },
     {
+      "id": "mount-donna-buang-x8z6|sunset|2026-12-11",
+      "t": 1796981508000,
+      "key": "sunset",
+      "locId": "mount-donna-buang-x8z6",
+      "loc": "Mount Donna Buang",
+      "score": 98,
+      "why": "Mid/high cloud 71%, low cloud 0% here / 0% on the horizon",
+      "sent": 1796949653520
+    },
+    {
       "id": "cathedral-abnm|sunset|2026-12-11",
       "t": 1796981443000,
       "key": "sunset",
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
-      "score": 100,
-      "why": "Mid/high cloud 56%, low cloud 0% here / 0% on the horizon",
+      "score": 77,
+      "why": "Mid/high cloud 79%, low cloud 0% here / 0% on the horizon",
       "sent": 1796856334658
     },
     {
@@ -296,8 +326,8 @@
       "key": "sunset",
       "locId": "mount-buffalo-664r",
       "loc": "Mount Buffalo",
-      "score": 90,
-      "why": "Mid/high cloud 74%, low cloud 0% here / 0% on the horizon",
+      "score": 100,
+      "why": "Mid/high cloud 50%, low cloud 0% here / 0% on the horizon",
       "sent": 1796759216650
     },
     {
@@ -307,7 +337,7 @@
       "locId": "mount-mckay-eta1",
       "loc": "Mount McKay",
       "score": 100,
-      "why": "Mid/high cloud 64%, low cloud 0% here / 0% on the horizon",
+      "why": "Mid/high cloud 39%, low cloud 0% here / 0% on the horizon",
       "sent": 1796789916940
     },
     {
@@ -4969,36 +4999,6 @@
       "score": 85,
       "why": "Mid/high cloud 28%, low cloud 0% here / 0% on the horizon",
       "sent": 1794082464128
-    },
-    {
-      "id": "portsea-2rdc|sunset|2026-11-10",
-      "t": 1794301552000,
-      "key": "sunset",
-      "locId": "portsea-2rdc",
-      "loc": "Portsea",
-      "score": 97,
-      "why": "Mid/high cloud 62%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794168984514
-    },
-    {
-      "id": "gunnamatta|sunset|2026-11-10",
-      "t": 1794301552000,
-      "key": "sunset",
-      "locId": "gunnamatta",
-      "loc": "Gunnamatta Beach",
-      "score": 94,
-      "why": "Mid/high cloud 62%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794168984514
-    },
-    {
-      "id": "cape-schanck|sunset|2026-11-10",
-      "t": 1794301543000,
-      "key": "sunset",
-      "locId": "cape-schanck",
-      "loc": "Cape Schanck (Pulpit Rock)",
-      "score": 93,
-      "why": "Mid/high cloud 58%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794168984514
     }
   ],
   "keepalive": 1794935047678
