@@ -7,7 +7,7 @@
       "locId": "mount-william-he8i",
       "loc": "Mount William",
       "score": 85,
-      "why": "Visibility 740 m, humidity 99%, wind 8 km/h around 6:02am",
+      "why": "Visibility 820 m, humidity 100%, wind 8 km/h around 3:02am",
       "sent": 1796949653520
     },
     {
@@ -116,8 +116,8 @@
       "key": "sunrise",
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
-      "score": 100,
-      "why": "Mid/high cloud 33%, low cloud 0% here / 0% on the horizon",
+      "score": 80,
+      "why": "Mid/high cloud 27%, low cloud 0% here / 0% on the horizon",
       "sent": 1796856334658
     },
     {
@@ -146,8 +146,8 @@
       "key": "sunrise",
       "locId": "mount-buffalo-664r",
       "loc": "Mount Buffalo",
-      "score": 90,
-      "why": "Mid/high cloud 74%, low cloud 0% here / 0% on the horizon",
+      "score": 100,
+      "why": "Mid/high cloud 54%, low cloud 0% here / 0% on the horizon",
       "sent": 1796856334658
     },
     {
@@ -156,8 +156,8 @@
       "key": "sunrise",
       "locId": "mount-mckay-eta1",
       "loc": "Mount McKay",
-      "score": 100,
-      "why": "Mid/high cloud 55%, low cloud 0% here / 0% on the horizon",
+      "score": 95,
+      "why": "Mid/high cloud 72%, low cloud 0% here / 0% on the horizon",
       "sent": 1796891701395
     },
     {
@@ -191,6 +191,16 @@
       "sent": 1796891701395
     },
     {
+      "id": "port-campbell-national-park-3e78|fog|2026-12-12",
+      "t": 1797015410000,
+      "key": "fog",
+      "locId": "port-campbell-national-park-3e78",
+      "loc": "Port Campbell National Park",
+      "score": 60,
+      "why": "Visibility 1.4 km, humidity 92%, wind 8 km/h around 2:56am",
+      "sent": 1796982754911
+    },
+    {
       "id": "mount-buffalo-664r|sunrise|2026-12-12",
       "t": 1797014836000,
       "key": "sunrise",
@@ -206,8 +216,8 @@
       "key": "sunrise",
       "locId": "mount-mckay-eta1",
       "loc": "Mount McKay",
-      "score": 95,
-      "why": "Mid/high cloud 67%, low cloud 0% here / 7% on the horizon",
+      "score": 64,
+      "why": "Mid/high cloud 84%, low cloud 0% here / 2% on the horizon",
       "sent": 1796891701395
     },
     {
@@ -236,8 +246,8 @@
       "key": "sunset",
       "locId": "mount-william-he8i",
       "loc": "Mount William",
-      "score": 72,
-      "why": "Mid/high cloud 81%, low cloud 0% here / 0% on the horizon",
+      "score": 80,
+      "why": "Mid/high cloud 78%, low cloud 0% here / 0% on the horizon",
       "sent": 1796891701395
     },
     {
@@ -286,8 +296,8 @@
       "key": "sunset",
       "locId": "albert-park-i4kh",
       "loc": "Albert Park",
-      "score": 82,
-      "why": "Mid/high cloud 77%, low cloud 0% here / 0% on the horizon",
+      "score": 99,
+      "why": "Mid/high cloud 68%, low cloud 0% here / 1% on the horizon",
       "sent": 1796891701395
     },
     {
@@ -296,8 +306,8 @@
       "key": "sunset",
       "locId": "rowville-xpvw",
       "loc": "Rowville",
-      "score": 70,
-      "why": "Mid/high cloud 82%, low cloud 0% here / 0% on the horizon",
+      "score": 98,
+      "why": "Mid/high cloud 71%, low cloud 0% here / 0% on the horizon",
       "sent": 1796891701395
     },
     {
@@ -306,8 +316,8 @@
       "key": "sunset",
       "locId": "mount-donna-buang-x8z6",
       "loc": "Mount Donna Buang",
-      "score": 98,
-      "why": "Mid/high cloud 71%, low cloud 0% here / 0% on the horizon",
+      "score": 100,
+      "why": "Mid/high cloud 51%, low cloud 0% here / 0% on the horizon",
       "sent": 1796949653520
     },
     {
@@ -316,8 +326,8 @@
       "key": "sunset",
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
-      "score": 77,
-      "why": "Mid/high cloud 79%, low cloud 0% here / 0% on the horizon",
+      "score": 100,
+      "why": "Mid/high cloud 54%, low cloud 0% here / 0% on the horizon",
       "sent": 1796856334658
     },
     {
@@ -327,7 +337,7 @@
       "locId": "mount-buffalo-664r",
       "loc": "Mount Buffalo",
       "score": 100,
-      "why": "Mid/high cloud 50%, low cloud 0% here / 0% on the horizon",
+      "why": "Mid/high cloud 59%, low cloud 0% here / 0% on the horizon",
       "sent": 1796759216650
     },
     {
@@ -336,8 +346,8 @@
       "key": "sunset",
       "locId": "mount-mckay-eta1",
       "loc": "Mount McKay",
-      "score": 100,
-      "why": "Mid/high cloud 39%, low cloud 0% here / 0% on the horizon",
+      "score": 75,
+      "why": "Mid/high cloud 80%, low cloud 0% here / 0% on the horizon",
       "sent": 1796789916940
     },
     {
@@ -4989,16 +4999,6 @@
       "score": 98,
       "why": "Mid/high cloud 71%, low cloud 0% here / 0% on the horizon",
       "sent": 1794214255652
-    },
-    {
-      "id": "mount-william-he8i|sunset|2026-11-10",
-      "t": 1794301946000,
-      "key": "sunset",
-      "locId": "mount-william-he8i",
-      "loc": "Mount William",
-      "score": 85,
-      "why": "Mid/high cloud 28%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794082464128
     }
   ],
   "keepalive": 1794935047678
