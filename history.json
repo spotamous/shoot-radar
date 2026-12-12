@@ -1,13 +1,73 @@
 {
   "entries": [
     {
+      "id": "mount-william-he8i|fog|2026-12-16",
+      "t": 1797361400000,
+      "key": "fog",
+      "locId": "mount-william-he8i",
+      "loc": "Mount William",
+      "score": 85,
+      "why": "Visibility 600 m, humidity 99%, wind 5 km/h around 6:03am",
+      "sent": 1797117737387
+    },
+    {
+      "id": "mepunga-77d3|fog|2026-12-16",
+      "t": 1797361185000,
+      "key": "fog",
+      "locId": "mepunga-77d3",
+      "loc": "Childers Cove",
+      "score": 100,
+      "why": "Visibility 400 m, humidity 94%, wind 10 km/h around 6:59am",
+      "sent": 1797117737387
+    },
+    {
+      "id": "port-campbell-national-park-3e78|fog|2026-12-16",
+      "t": 1797361065000,
+      "key": "fog",
+      "locId": "port-campbell-national-park-3e78",
+      "loc": "Port Campbell National Park",
+      "score": 100,
+      "why": "Visibility 320 m, humidity 93%, wind 6 km/h around 4:57am",
+      "sent": 1797117737387
+    },
+    {
+      "id": "portsea-2rdc|fog|2026-12-16",
+      "t": 1797360658000,
+      "key": "fog",
+      "locId": "portsea-2rdc",
+      "loc": "Portsea",
+      "score": 60,
+      "why": "Visibility 1.7 km, humidity 88%, wind 6 km/h around 6:50am",
+      "sent": 1797117737387
+    },
+    {
+      "id": "cape-woolamai|fog|2026-12-16",
+      "t": 1797360510000,
+      "key": "fog",
+      "locId": "cape-woolamai",
+      "loc": "Cape Woolamai (The Pinnacles)",
+      "score": 85,
+      "why": "Visibility 620 m, humidity 91%, wind 8 km/h around 5:48am",
+      "sent": 1797117737387
+    },
+    {
+      "id": "mount-mckay-eta1|fog|2026-12-16",
+      "t": 1797360352000,
+      "key": "fog",
+      "locId": "mount-mckay-eta1",
+      "loc": "Mount McKay",
+      "score": 100,
+      "why": "Visibility 280 m, humidity 90%, wind 1 km/h around 2:45am",
+      "sent": 1797117737387
+    },
+    {
       "id": "mount-william-he8i|fog|2026-12-15",
       "t": 1797274982000,
       "key": "fog",
       "locId": "mount-william-he8i",
       "loc": "Mount William",
-      "score": 100,
-      "why": "Visibility 320 m, humidity 98%, wind 11 km/h around 7:03am",
+      "score": 85,
+      "why": "Visibility 800 m, humidity 99%, wind 9 km/h around 6:03am",
       "sent": 1797036590776
     },
     {
@@ -16,9 +76,19 @@
       "key": "fog",
       "locId": "rowville-xpvw",
       "loc": "Rowville",
-      "score": 60,
-      "why": "Visibility 1.5 km, humidity 91%, wind 4 km/h around 6:50am",
+      "score": 85,
+      "why": "Visibility 620 m, humidity 96%, wind 4 km/h around 5:50am",
       "sent": 1797036590776
+    },
+    {
+      "id": "portsea-2rdc|fog|2026-12-15",
+      "t": 1797274241000,
+      "key": "fog",
+      "locId": "portsea-2rdc",
+      "loc": "Portsea",
+      "score": 60,
+      "why": "Visibility 1.9 km, humidity 79%, wind 16 km/h around 6:50am",
+      "sent": 1797117737387
     },
     {
       "id": "mount-buffalo-664r|sunrise|2026-12-15",
@@ -46,8 +116,8 @@
       "key": "fog",
       "locId": "mount-william-he8i",
       "loc": "Mount William",
-      "score": 80,
-      "why": "Visibility 23.7 km, humidity 99%, wind 6 km/h around 6:02am",
+      "score": 100,
+      "why": "Visibility 380 m, humidity 100%, wind 8 km/h around 4:02am",
       "sent": 1796949653520
     },
     {
@@ -82,12 +152,12 @@
     },
     {
       "id": "mount-buffalo-664r|storm|2026-12-13",
-      "t": 1797138000000,
+      "t": 1797127200000,
       "key": "storm",
       "locId": "mount-buffalo-664r",
       "loc": "Mount Buffalo",
-      "score": 75,
-      "why": "Thunderstorm forecast around 4:00pm, 32% rain chance",
+      "score": 85,
+      "why": "Thunderstorm forecast around 1:00pm, 35% rain chance",
       "sent": 1797036590776
     },
     {
@@ -4929,76 +4999,6 @@
       "score": 56,
       "why": "3 h dark, moonless, ≤20% cloud from 10:00pm; core up from 10:00pm (Waxing crescent, 5% lit)",
       "sent": 1794342473597
-    },
-    {
-      "id": "port-campbell-national-park-3e78|milkyway|2026-11-11",
-      "t": 1794394800000,
-      "key": "milkyway",
-      "locId": "port-campbell-national-park-3e78",
-      "loc": "Port Campbell National Park",
-      "score": 56,
-      "why": "3 h dark, moonless, ≤20% cloud from 10:00pm; core up from 10:00pm (Waxing crescent, 5% lit)",
-      "sent": 1794386226864
-    },
-    {
-      "id": "mount-william-he8i|fog|2026-11-11",
-      "t": 1794338039000,
-      "key": "fog",
-      "locId": "mount-william-he8i",
-      "loc": "Mount William",
-      "score": 100,
-      "why": "Visibility 480 m, humidity 100%, wind 18 km/h around 6:13am",
-      "sent": 1794082464128
-    },
-    {
-      "id": "albert-park-i4kh|sunrise|2026-11-11",
-      "t": 1794337425000,
-      "key": "sunrise",
-      "locId": "albert-park-i4kh",
-      "loc": "Albert Park",
-      "score": 96,
-      "why": "Mid/high cloud 61%, low cloud 0% here / 5% on the horizon",
-      "sent": 1794256263166
-    },
-    {
-      "id": "gunnamatta|sunrise|2026-11-11",
-      "t": 1794337358000,
-      "key": "sunrise",
-      "locId": "gunnamatta",
-      "loc": "Gunnamatta Beach",
-      "score": 99,
-      "why": "Mid/high cloud 30%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794299821559
-    },
-    {
-      "id": "portsea-2rdc|sunrise|2026-11-11",
-      "t": 1794337358000,
-      "key": "sunrise",
-      "locId": "portsea-2rdc",
-      "loc": "Portsea",
-      "score": 99,
-      "why": "Mid/high cloud 30%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794299821559
-    },
-    {
-      "id": "rowville-xpvw|sunrise|2026-11-11",
-      "t": 1794337342000,
-      "key": "sunrise",
-      "locId": "rowville-xpvw",
-      "loc": "Rowville",
-      "score": 100,
-      "why": "Mid/high cloud 35%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794256263166
-    },
-    {
-      "id": "cape-schanck|sunrise|2026-11-11",
-      "t": 1794337331000,
-      "key": "sunrise",
-      "locId": "cape-schanck",
-      "loc": "Cape Schanck (Pulpit Rock)",
-      "score": 69,
-      "why": "Mid/high cloud 25%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794299821559
     }
   ],
   "keepalive": 1794935047678
