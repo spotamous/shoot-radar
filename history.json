@@ -6,8 +6,8 @@
       "key": "fog",
       "locId": "mount-william-he8i",
       "loc": "Mount William",
-      "score": 85,
-      "why": "Visibility 600 m, humidity 99%, wind 5 km/h around 6:03am",
+      "score": 80,
+      "why": "Visibility 23.0 km, humidity 98%, wind 4 km/h around 5:03am",
       "sent": 1797117737387
     },
     {
@@ -16,8 +16,8 @@
       "key": "fog",
       "locId": "mepunga-77d3",
       "loc": "Childers Cove",
-      "score": 100,
-      "why": "Visibility 400 m, humidity 94%, wind 10 km/h around 6:59am",
+      "score": 85,
+      "why": "Visibility 840 m, humidity 93%, wind 9 km/h around 6:59am",
       "sent": 1797117737387
     },
     {
@@ -27,7 +27,7 @@
       "locId": "port-campbell-national-park-3e78",
       "loc": "Port Campbell National Park",
       "score": 100,
-      "why": "Visibility 320 m, humidity 93%, wind 6 km/h around 4:57am",
+      "why": "Visibility 440 m, humidity 92%, wind 6 km/h around 4:57am",
       "sent": 1797117737387
     },
     {
@@ -39,6 +39,26 @@
       "score": 60,
       "why": "Visibility 1.7 km, humidity 88%, wind 6 km/h around 6:50am",
       "sent": 1797117737387
+    },
+    {
+      "id": "taggerty-river-mjcs|fog|2026-12-16",
+      "t": 1797360655000,
+      "key": "fog",
+      "locId": "taggerty-river-mjcs",
+      "loc": "Taggerty River",
+      "score": 100,
+      "why": "Visibility 480 m, humidity 99%, wind 4 km/h around 4:50am",
+      "sent": 1797149488144
+    },
+    {
+      "id": "cathedral-abnm|fog|2026-12-16",
+      "t": 1797360623000,
+      "key": "fog",
+      "locId": "cathedral-abnm",
+      "loc": "Cathedral Ranges",
+      "score": 100,
+      "why": "Visibility 300 m, humidity 99%, wind 10 km/h around 3:50am",
+      "sent": 1797149488144
     },
     {
       "id": "cape-woolamai|fog|2026-12-16",
@@ -57,8 +77,28 @@
       "locId": "mount-mckay-eta1",
       "loc": "Mount McKay",
       "score": 100,
-      "why": "Visibility 280 m, humidity 90%, wind 1 km/h around 2:45am",
+      "why": "Visibility 320 m, humidity 90%, wind 2 km/h around 2:45am",
       "sent": 1797117737387
+    },
+    {
+      "id": "mount-buffalo-664r|sunset|2026-12-15",
+      "t": 1797326867000,
+      "key": "sunset",
+      "locId": "mount-buffalo-664r",
+      "loc": "Mount Buffalo",
+      "score": 64,
+      "why": "Mid/high cloud 22%, low cloud 0% here / 0% on the horizon",
+      "sent": 1797149488144
+    },
+    {
+      "id": "mount-mckay-eta1|sunset|2026-12-15",
+      "t": 1797326748000,
+      "key": "sunset",
+      "locId": "mount-mckay-eta1",
+      "loc": "Mount McKay",
+      "score": 100,
+      "why": "Mid/high cloud 47%, low cloud 0% here / 0% on the horizon",
+      "sent": 1797149488144
     },
     {
       "id": "mount-william-he8i|fog|2026-12-15",
@@ -67,7 +107,7 @@
       "locId": "mount-william-he8i",
       "loc": "Mount William",
       "score": 85,
-      "why": "Visibility 800 m, humidity 99%, wind 9 km/h around 6:03am",
+      "why": "Visibility 880 m, humidity 99%, wind 8 km/h around 5:03am",
       "sent": 1797036590776
     },
     {
@@ -117,7 +157,7 @@
       "locId": "mount-william-he8i",
       "loc": "Mount William",
       "score": 100,
-      "why": "Visibility 380 m, humidity 100%, wind 8 km/h around 4:02am",
+      "why": "Visibility 480 m, humidity 100%, wind 7 km/h around 5:02am",
       "sent": 1796949653520
     },
     {
@@ -4959,46 +4999,6 @@
       "score": 80,
       "why": "Visibility 6.7 km, humidity 97%, wind 2 km/h around 4:00am",
       "sent": 1794168984514
-    },
-    {
-      "id": "cathedral-abnm|fog|2026-11-12",
-      "t": 1794423618000,
-      "key": "fog",
-      "locId": "cathedral-abnm",
-      "loc": "Cathedral Ranges",
-      "score": 85,
-      "why": "Visibility 760 m, humidity 94%, wind 7 km/h around 6:00am",
-      "sent": 1794168984514
-    },
-    {
-      "id": "mount-buffalo-664r|fog|2026-11-12",
-      "t": 1794423459000,
-      "key": "fog",
-      "locId": "mount-buffalo-664r",
-      "loc": "Mount Buffalo",
-      "score": 60,
-      "why": "Visibility 1.5 km, humidity 83%, wind 0 km/h around 5:57am",
-      "sent": 1794168984514
-    },
-    {
-      "id": "mount-mckay-eta1|fog|2026-11-12",
-      "t": 1794423319000,
-      "key": "fog",
-      "locId": "mount-mckay-eta1",
-      "loc": "Mount McKay",
-      "score": 60,
-      "why": "Visibility 1.3 km, humidity 74%, wind 2 km/h around 2:55am",
-      "sent": 1794168984514
-    },
-    {
-      "id": "mepunga-77d3|milkyway|2026-11-11",
-      "t": 1794394800000,
-      "key": "milkyway",
-      "locId": "mepunga-77d3",
-      "loc": "Childers Cove",
-      "score": 56,
-      "why": "3 h dark, moonless, ≤20% cloud from 10:00pm; core up from 10:00pm (Waxing crescent, 5% lit)",
-      "sent": 1794342473597
     }
   ],
   "keepalive": 1794935047678
