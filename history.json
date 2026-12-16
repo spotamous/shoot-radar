@@ -1,13 +1,23 @@
 {
   "entries": [
     {
+      "id": "cathedral-abnm|fog|2026-12-19",
+      "t": 1797619888000,
+      "key": "fog",
+      "locId": "cathedral-abnm",
+      "loc": "Cathedral Ranges",
+      "score": 60,
+      "why": "Visibility 1.5 km, humidity 83%, wind 15 km/h around 3:51am",
+      "sent": 1797390711381
+    },
+    {
       "id": "mount-mckay-eta1|fog|2026-12-18",
       "t": 1797533194000,
       "key": "fog",
       "locId": "mount-mckay-eta1",
       "loc": "Mount McKay",
-      "score": 99,
-      "why": "Visibility 240 m, humidity 99%, wind 8 km/h around 2:46am",
+      "score": 97,
+      "why": "Visibility 160 m, humidity 100%, wind 9 km/h around 2:46am",
       "sent": 1797346145660
     },
     {
@@ -26,8 +36,8 @@
       "key": "sunrise",
       "locId": "mount-william-he8i",
       "loc": "Mount William",
-      "score": 99,
-      "why": "Mid/high cloud 41%, low cloud 0% here / 0% on the horizon",
+      "score": 100,
+      "why": "Mid/high cloud 62%, low cloud 0% here / 0% on the horizon",
       "sent": 1797203275904
     },
     {
@@ -46,8 +56,8 @@
       "key": "sunrise",
       "locId": "port-campbell-national-park-3e78",
       "loc": "Port Campbell National Park",
-      "score": 99,
-      "why": "Mid/high cloud 38%, low cloud 0% here / 0% on the horizon",
+      "score": 100,
+      "why": "Mid/high cloud 45%, low cloud 0% here / 0% on the horizon, clearing after rain",
       "sent": 1797237922857
     },
     {
@@ -56,8 +66,8 @@
       "key": "sunrise",
       "locId": "rowville-xpvw",
       "loc": "Rowville",
-      "score": 64,
-      "why": "Mid/high cloud 22%, low cloud 0% here / 0% on the horizon",
+      "score": 89,
+      "why": "Mid/high cloud 74%, low cloud 0% here / 0% on the horizon",
       "sent": 1797346145660
     },
     {
@@ -66,8 +76,8 @@
       "key": "sunrise",
       "locId": "gunnamatta",
       "loc": "Gunnamatta Beach",
-      "score": 98,
-      "why": "Mid/high cloud 41%, low cloud 0% here / 0% on the horizon",
+      "score": 68,
+      "why": "Mid/high cloud 83%, low cloud 0% here / 0% on the horizon",
       "sent": 1797307345937
     },
     {
@@ -76,8 +86,8 @@
       "key": "sunrise",
       "locId": "portsea-2rdc",
       "loc": "Portsea",
-      "score": 97,
-      "why": "Mid/high cloud 41%, low cloud 0% here / 0% on the horizon",
+      "score": 68,
+      "why": "Mid/high cloud 83%, low cloud 0% here / 0% on the horizon",
       "sent": 1797307345937
     },
     {
@@ -107,7 +117,7 @@
       "locId": "mount-donna-buang-x8z6",
       "loc": "Mount Donna Buang",
       "score": 100,
-      "why": "Mid/high cloud 69%, low cloud 0% here / 0% on the horizon",
+      "why": "Mid/high cloud 59%, low cloud 0% here / 0% on the horizon",
       "sent": 1797307345937
     },
     {
@@ -166,8 +176,8 @@
       "key": "sunset",
       "locId": "mount-william-he8i",
       "loc": "Mount William",
-      "score": 69,
-      "why": "Mid/high cloud 24%, low cloud 0% here / 0% on the horizon",
+      "score": 98,
+      "why": "Mid/high cloud 71%, low cloud 0% here / 0% on the horizon",
       "sent": 1797307345937
     },
     {
@@ -217,7 +227,7 @@
       "locId": "cape-woolamai",
       "loc": "Cape Woolamai (The Pinnacles)",
       "score": 100,
-      "why": "Mid/high cloud 63%, low cloud 0% here / 0% on the horizon",
+      "why": "Mid/high cloud 30%, low cloud 0% here / 0% on the horizon",
       "sent": 1797203275904
     },
     {
@@ -227,7 +237,7 @@
       "locId": "albert-park-i4kh",
       "loc": "Albert Park",
       "score": 100,
-      "why": "Mid/high cloud 57%, low cloud 0% here / 0% on the horizon",
+      "why": "Mid/high cloud 56%, low cloud 0% here / 0% on the horizon",
       "sent": 1797203275904
     },
     {
@@ -237,7 +247,7 @@
       "locId": "rowville-xpvw",
       "loc": "Rowville",
       "score": 100,
-      "why": "Mid/high cloud 59%, low cloud 0% here / 0% on the horizon",
+      "why": "Mid/high cloud 45%, low cloud 0% here / 0% on the horizon",
       "sent": 1797203275904
     },
     {
@@ -247,7 +257,7 @@
       "locId": "mount-donna-buang-x8z6",
       "loc": "Mount Donna Buang",
       "score": 100,
-      "why": "Mid/high cloud 63%, low cloud 0% here / 0% on the horizon",
+      "why": "Mid/high cloud 31%, low cloud 0% here / 0% on the horizon",
       "sent": 1797203275904
     },
     {
@@ -4989,16 +4999,6 @@
       "score": 75,
       "why": "Thunderstorm forecast around 1:00pm, 92% rain chance",
       "sent": 1794386226864
-    },
-    {
-      "id": "mount-william-he8i|fog|2026-11-14",
-      "t": 1794597089000,
-      "key": "fog",
-      "locId": "mount-william-he8i",
-      "loc": "Mount William",
-      "score": 100,
-      "why": "Visibility 500 m, humidity 100%, wind 7 km/h around 3:11am",
-      "sent": 1794342473597
     }
   ],
   "keepalive": 1794935047678
