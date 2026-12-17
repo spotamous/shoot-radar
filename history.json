@@ -1,6 +1,56 @@
 {
   "entries": [
     {
+      "id": "rowville-xpvw|fog|2026-12-20",
+      "t": 1797706359000,
+      "key": "fog",
+      "locId": "rowville-xpvw",
+      "loc": "Rowville",
+      "score": 72,
+      "why": "Visibility 18.5 km, humidity 97%, wind 6 km/h around 2:52am",
+      "sent": 1797469476806
+    },
+    {
+      "id": "portsea-2rdc|sunrise|2026-12-20",
+      "t": 1797706348000,
+      "key": "sunrise",
+      "locId": "portsea-2rdc",
+      "loc": "Portsea",
+      "score": 99,
+      "why": "Mid/high cloud 52%, low cloud 2% here / 2% on the horizon",
+      "sent": 1797469476806
+    },
+    {
+      "id": "gunnamatta|sunrise|2026-12-20",
+      "t": 1797706348000,
+      "key": "sunrise",
+      "locId": "gunnamatta",
+      "loc": "Gunnamatta Beach",
+      "score": 91,
+      "why": "Mid/high cloud 52%, low cloud 2% here / 13% on the horizon",
+      "sent": 1797469476806
+    },
+    {
+      "id": "cape-schanck|sunrise|2026-12-20",
+      "t": 1797706317000,
+      "key": "sunrise",
+      "locId": "cape-schanck",
+      "loc": "Cape Schanck (Pulpit Rock)",
+      "score": 91,
+      "why": "Mid/high cloud 49%, low cloud 2% here / 13% on the horizon",
+      "sent": 1797469476806
+    },
+    {
+      "id": "cape-woolamai|fog|2026-12-20",
+      "t": 1797706200000,
+      "key": "fog",
+      "locId": "cape-woolamai",
+      "loc": "Cape Woolamai (The Pinnacles)",
+      "score": 92,
+      "why": "Visibility 380 m, humidity 95%, wind 4 km/h around 2:50am",
+      "sent": 1797469476806
+    },
+    {
       "id": "flinders-blowhole|sunset|2026-12-19",
       "t": 1797673362000,
       "key": "sunset",
@@ -21,13 +71,23 @@
       "sent": 1797445394769
     },
     {
+      "id": "mount-buffalo-664r|sunset|2026-12-19",
+      "t": 1797672620000,
+      "key": "sunset",
+      "locId": "mount-buffalo-664r",
+      "loc": "Mount Buffalo",
+      "score": 70,
+      "why": "Mid/high cloud 82%, low cloud 0% here / 0% on the horizon",
+      "sent": 1797469476806
+    },
+    {
       "id": "cathedral-abnm|fog|2026-12-19",
       "t": 1797619888000,
       "key": "fog",
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
       "score": 60,
-      "why": "Visibility 1.4 km, humidity 84%, wind 15 km/h around 3:51am",
+      "why": "Visibility 1.8 km, humidity 87%, wind 14 km/h around 2:51am",
       "sent": 1797390711381
     },
     {
@@ -4939,66 +4999,6 @@
       "score": 69,
       "why": "Mid/high cloud 38%, low cloud 30% here / 18% on the horizon, 43% rain chance",
       "sent": 1794644856615
-    },
-    {
-      "id": "mount-william-he8i|fog|2026-11-15",
-      "t": 1794683443000,
-      "key": "fog",
-      "locId": "mount-william-he8i",
-      "loc": "Mount William",
-      "score": 80,
-      "why": "Visibility 22.9 km, humidity 98%, wind 4 km/h around 4:10am",
-      "sent": 1794431209406
-    },
-    {
-      "id": "mount-william-he8i|sunrise|2026-11-15",
-      "t": 1794683443000,
-      "key": "sunrise",
-      "locId": "mount-william-he8i",
-      "loc": "Mount William",
-      "score": 63,
-      "why": "Mid/high cloud 66%, low cloud 72% here / 20% on the horizon",
-      "sent": 1794472854621
-    },
-    {
-      "id": "albert-park-i4kh|sunrise|2026-11-15",
-      "t": 1794682824000,
-      "key": "sunrise",
-      "locId": "albert-park-i4kh",
-      "loc": "Albert Park",
-      "score": 64,
-      "why": "Mid/high cloud 27%, low cloud 6% here / 28% on the horizon",
-      "sent": 1794515340710
-    },
-    {
-      "id": "gunnamatta|sunrise|2026-11-15",
-      "t": 1794682752000,
-      "key": "sunrise",
-      "locId": "gunnamatta",
-      "loc": "Gunnamatta Beach",
-      "score": 62,
-      "why": "Mid/high cloud 45%, low cloud 49% here / 41% on the horizon",
-      "sent": 1794431209406
-    },
-    {
-      "id": "portsea-2rdc|sunrise|2026-11-15",
-      "t": 1794682752000,
-      "key": "sunrise",
-      "locId": "portsea-2rdc",
-      "loc": "Portsea",
-      "score": 76,
-      "why": "Mid/high cloud 45%, low cloud 49% here / 22% on the horizon",
-      "sent": 1794431209406
-    },
-    {
-      "id": "rowville-xpvw|fog|2026-11-15",
-      "t": 1794682740000,
-      "key": "fog",
-      "locId": "rowville-xpvw",
-      "loc": "Rowville",
-      "score": 71,
-      "why": "Visibility 10.1 km, humidity 97%, wind 6 km/h around 3:59am",
-      "sent": 1794515340710
     }
   ],
   "keepalive": 1794935047678
