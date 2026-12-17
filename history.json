@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "id": "mount-mckay-eta1|storm|2026-12-20",
+      "t": 1797750000000,
+      "key": "storm",
+      "locId": "mount-mckay-eta1",
+      "loc": "Mount McKay",
+      "score": 75,
+      "why": "Thunderstorm forecast around 6:00pm, 30% rain chance",
+      "sent": 1797518240062
+    },
+    {
       "id": "rowville-xpvw|fog|2026-12-20",
       "t": 1797706359000,
       "key": "fog",
@@ -46,9 +56,29 @@
       "key": "fog",
       "locId": "cape-woolamai",
       "loc": "Cape Woolamai (The Pinnacles)",
-      "score": 92,
-      "why": "Visibility 380 m, humidity 95%, wind 4 km/h around 2:50am",
+      "score": 100,
+      "why": "Visibility 240 m, humidity 97%, wind 2 km/h around 4:50am",
       "sent": 1797469476806
+    },
+    {
+      "id": "mount-mckay-eta1|sunrise|2026-12-20",
+      "t": 1797706043000,
+      "key": "sunrise",
+      "locId": "mount-mckay-eta1",
+      "loc": "Mount McKay",
+      "score": 100,
+      "why": "Mid/high cloud 53%, low cloud 0% here / 0% on the horizon",
+      "sent": 1797518240062
+    },
+    {
+      "id": "mount-william-he8i|sunset|2026-12-19",
+      "t": 1797673699000,
+      "key": "sunset",
+      "locId": "mount-william-he8i",
+      "loc": "Mount William",
+      "score": 100,
+      "why": "Mid/high cloud 34%, low cloud 0% here / 0% on the horizon",
+      "sent": 1797518240062
     },
     {
       "id": "flinders-blowhole|sunset|2026-12-19",
@@ -81,13 +111,23 @@
       "sent": 1797469476806
     },
     {
+      "id": "mount-mckay-eta1|sunset|2026-12-19",
+      "t": 1797672501000,
+      "key": "sunset",
+      "locId": "mount-mckay-eta1",
+      "loc": "Mount McKay",
+      "score": 65,
+      "why": "Mid/high cloud 84%, low cloud 0% here / 0% on the horizon",
+      "sent": 1797518240062
+    },
+    {
       "id": "cathedral-abnm|fog|2026-12-19",
       "t": 1797619888000,
       "key": "fog",
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
       "score": 60,
-      "why": "Visibility 1.8 km, humidity 87%, wind 14 km/h around 2:51am",
+      "why": "Visibility 1.3 km, humidity 86%, wind 14 km/h around 2:51am",
       "sent": 1797390711381
     },
     {
@@ -4959,46 +4999,6 @@
       "score": 65,
       "why": "Mid/high cloud 22%, low cloud 14% here / 5% on the horizon, clearing after rain",
       "sent": 1794515340710
-    },
-    {
-      "id": "flinders-blowhole|sunset|2026-11-15",
-      "t": 1794733878000,
-      "key": "sunset",
-      "locId": "flinders-blowhole",
-      "loc": "Flinders Blowhole",
-      "score": 65,
-      "why": "Mid/high cloud 22%, low cloud 14% here / 2% on the horizon, clearing after rain",
-      "sent": 1794515340710
-    },
-    {
-      "id": "albert-park-i4kh|sunset|2026-11-15",
-      "t": 1794733783000,
-      "key": "sunset",
-      "locId": "albert-park-i4kh",
-      "loc": "Albert Park",
-      "score": 65,
-      "why": "Mid/high cloud 45%, low cloud 27% here / 13% on the horizon, 57% rain chance",
-      "sent": 1794687357423
-    },
-    {
-      "id": "cape-woolamai|sunset|2026-11-15",
-      "t": 1794733760000,
-      "key": "sunset",
-      "locId": "cape-woolamai",
-      "loc": "Cape Woolamai (The Pinnacles)",
-      "score": 66,
-      "why": "Mid/high cloud 23%, low cloud 20% here / 19% on the horizon, clearing after rain",
-      "sent": 1794644856615
-    },
-    {
-      "id": "rowville-xpvw|sunset|2026-11-15",
-      "t": 1794733738000,
-      "key": "sunset",
-      "locId": "rowville-xpvw",
-      "loc": "Rowville",
-      "score": 69,
-      "why": "Mid/high cloud 38%, low cloud 30% here / 18% on the horizon, 43% rain chance",
-      "sent": 1794644856615
     }
   ],
   "keepalive": 1794935047678
