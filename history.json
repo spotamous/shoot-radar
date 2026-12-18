@@ -6,7 +6,7 @@
       "key": "sunset",
       "locId": "mount-william-he8i",
       "loc": "Mount William",
-      "score": 83,
+      "score": 84,
       "why": "Mid/high cloud 28%, low cloud 0% here / 0% on the horizon",
       "sent": 1797603905801
     },
@@ -26,8 +26,8 @@
       "key": "sunset",
       "locId": "mount-mckay-eta1",
       "loc": "Mount McKay",
-      "score": 98,
-      "why": "Mid/high cloud 39%, low cloud 0% here / 0% on the horizon",
+      "score": 100,
+      "why": "Mid/high cloud 37%, low cloud 0% here / 0% on the horizon",
       "sent": 1797603905801
     },
     {
@@ -47,7 +47,7 @@
       "locId": "port-campbell-national-park-3e78",
       "loc": "Port Campbell National Park",
       "score": 100,
-      "why": "Visibility 200 m, humidity 97%, wind 6 km/h around 3:59am",
+      "why": "Visibility 220 m, humidity 96%, wind 6 km/h around 2:59am",
       "sent": 1797548692822
     },
     {
@@ -57,7 +57,7 @@
       "locId": "flinders-blowhole",
       "loc": "Flinders Blowhole",
       "score": 80,
-      "why": "Visibility 18.0 km, humidity 97%, wind 4 km/h around 4:52am",
+      "why": "Visibility 24.6 km, humidity 97%, wind 4 km/h around 3:52am",
       "sent": 1797548692822
     },
     {
@@ -67,7 +67,7 @@
       "locId": "cape-woolamai",
       "loc": "Cape Woolamai (The Pinnacles)",
       "score": 100,
-      "why": "Visibility 280 m, humidity 96%, wind 5 km/h around 3:50am",
+      "why": "Visibility 340 m, humidity 96%, wind 5 km/h around 3:50am",
       "sent": 1797548692822
     },
     {
@@ -86,8 +86,8 @@
       "key": "fog",
       "locId": "rowville-xpvw",
       "loc": "Rowville",
-      "score": 100,
-      "why": "Visibility 340 m, humidity 99%, wind 4 km/h around 4:52am",
+      "score": 85,
+      "why": "Visibility 840 m, humidity 99%, wind 3 km/h around 5:52am",
       "sent": 1797469476806
     },
     {
@@ -137,7 +137,7 @@
       "locId": "cape-woolamai",
       "loc": "Cape Woolamai (The Pinnacles)",
       "score": 100,
-      "why": "Visibility 160 m, humidity 98%, wind 2 km/h around 5:50am",
+      "why": "Visibility 260 m, humidity 95%, wind 3 km/h around 4:50am",
       "sent": 1797469476806
     },
     {
