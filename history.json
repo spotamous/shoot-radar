@@ -1,6 +1,26 @@
 {
   "entries": [
     {
+      "id": "port-campbell-national-park-3e78|sunset|2026-12-22",
+      "t": 1797933150000,
+      "key": "sunset",
+      "locId": "port-campbell-national-park-3e78",
+      "loc": "Port Campbell National Park",
+      "score": 61,
+      "why": "Mid/high cloud 82%, low cloud 0% here / 0% on the horizon, clearing after rain, 59% rain chance",
+      "sent": 1797687337084
+    },
+    {
+      "id": "mount-buffalo-664r|sunset|2026-12-22",
+      "t": 1797931918000,
+      "key": "sunset",
+      "locId": "mount-buffalo-664r",
+      "loc": "Mount Buffalo",
+      "score": 99,
+      "why": "Mid/high cloud 45%, low cloud 0% here / 0% on the horizon",
+      "sent": 1797687337084
+    },
+    {
       "id": "mount-william-he8i|sunset|2026-12-21",
       "t": 1797846566000,
       "key": "sunset",
@@ -47,7 +67,7 @@
       "locId": "port-campbell-national-park-3e78",
       "loc": "Port Campbell National Park",
       "score": 100,
-      "why": "Visibility 220 m, humidity 96%, wind 6 km/h around 2:59am",
+      "why": "Visibility 220 m, humidity 95%, wind 6 km/h around 2:59am",
       "sent": 1797548692822
     },
     {
@@ -57,7 +77,7 @@
       "locId": "flinders-blowhole",
       "loc": "Flinders Blowhole",
       "score": 80,
-      "why": "Visibility 24.6 km, humidity 97%, wind 4 km/h around 3:52am",
+      "why": "Visibility 24.6 km, humidity 97%, wind 4 km/h around 2:52am",
       "sent": 1797548692822
     },
     {
@@ -67,7 +87,7 @@
       "locId": "cape-woolamai",
       "loc": "Cape Woolamai (The Pinnacles)",
       "score": 100,
-      "why": "Visibility 340 m, humidity 96%, wind 5 km/h around 3:50am",
+      "why": "Visibility 480 m, humidity 96%, wind 6 km/h around 2:50am",
       "sent": 1797548692822
     },
     {
@@ -117,7 +137,7 @@
       "locId": "taggerty-river-mjcs",
       "loc": "Taggerty River",
       "score": 80,
-      "why": "Visibility 19.8 km, humidity 98%, wind 1 km/h around 2:52am",
+      "why": "Visibility 19.8 km, humidity 97%, wind 2 km/h around 2:52am",
       "sent": 1797603905801
     },
     {
@@ -137,7 +157,7 @@
       "locId": "cape-woolamai",
       "loc": "Cape Woolamai (The Pinnacles)",
       "score": 100,
-      "why": "Visibility 260 m, humidity 95%, wind 3 km/h around 4:50am",
+      "why": "Visibility 240 m, humidity 97%, wind 2 km/h around 4:50am",
       "sent": 1797469476806
     },
     {
@@ -4978,26 +4998,6 @@
       "loc": "Gunnamatta Beach",
       "score": 77,
       "why": "Mid/high cloud 65%, low cloud 20% here / 30% on the horizon",
-      "sent": 1794883037939
-    },
-    {
-      "id": "flinders-blowhole|sunset|2026-11-17",
-      "t": 1794906809000,
-      "key": "sunset",
-      "locId": "flinders-blowhole",
-      "loc": "Flinders Blowhole",
-      "score": 82,
-      "why": "Mid/high cloud 70%, low cloud 10% here / 24% on the horizon",
-      "sent": 1794883037939
-    },
-    {
-      "id": "cape-schanck|sunset|2026-11-17",
-      "t": 1794906809000,
-      "key": "sunset",
-      "locId": "cape-schanck",
-      "loc": "Cape Schanck (Pulpit Rock)",
-      "score": 73,
-      "why": "Mid/high cloud 70%, low cloud 10% here / 35% on the horizon",
       "sent": 1794883037939
     }
   ],
