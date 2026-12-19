@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "id": "mount-buffalo-664r|sunrise|2026-12-23",
+      "t": 1797965474000,
+      "key": "sunrise",
+      "locId": "mount-buffalo-664r",
+      "loc": "Mount Buffalo",
+      "score": 62,
+      "why": "Mid/high cloud 82%, low cloud 0% here / 2% on the horizon",
+      "sent": 1797719554752
+    },
+    {
       "id": "port-campbell-national-park-3e78|sunset|2026-12-22",
       "t": 1797933150000,
       "key": "sunset",
@@ -11,13 +21,73 @@
       "sent": 1797687337084
     },
     {
+      "id": "gunnamatta|sunset|2026-12-22",
+      "t": 1797932664000,
+      "key": "sunset",
+      "locId": "gunnamatta",
+      "loc": "Gunnamatta Beach",
+      "score": 61,
+      "why": "Mid/high cloud 85%, low cloud 0% here / 0% on the horizon",
+      "sent": 1797719554752
+    },
+    {
+      "id": "portsea-2rdc|sunset|2026-12-22",
+      "t": 1797932664000,
+      "key": "sunset",
+      "locId": "portsea-2rdc",
+      "loc": "Portsea",
+      "score": 61,
+      "why": "Mid/high cloud 85%, low cloud 0% here / 0% on the horizon",
+      "sent": 1797719554752
+    },
+    {
+      "id": "cape-schanck|sunset|2026-12-22",
+      "t": 1797932660000,
+      "key": "sunset",
+      "locId": "cape-schanck",
+      "loc": "Cape Schanck (Pulpit Rock)",
+      "score": 99,
+      "why": "Mid/high cloud 67%, low cloud 0% here / 0% on the horizon",
+      "sent": 1797719554752
+    },
+    {
+      "id": "flinders-blowhole|sunset|2026-12-22",
+      "t": 1797932660000,
+      "key": "sunset",
+      "locId": "flinders-blowhole",
+      "loc": "Flinders Blowhole",
+      "score": 99,
+      "why": "Mid/high cloud 67%, low cloud 0% here / 0% on the horizon",
+      "sent": 1797719554752
+    },
+    {
+      "id": "albert-park-i4kh|sunset|2026-12-22",
+      "t": 1797932533000,
+      "key": "sunset",
+      "locId": "albert-park-i4kh",
+      "loc": "Albert Park",
+      "score": 68,
+      "why": "Mid/high cloud 83%, low cloud 0% here / 0% on the horizon",
+      "sent": 1797719554752
+    },
+    {
+      "id": "rowville-xpvw|sunset|2026-12-22",
+      "t": 1797932494000,
+      "key": "sunset",
+      "locId": "rowville-xpvw",
+      "loc": "Rowville",
+      "score": 100,
+      "why": "Mid/high cloud 46%, low cloud 0% here / 0% on the horizon",
+      "sent": 1797719554752
+    },
+    {
       "id": "mount-buffalo-664r|sunset|2026-12-22",
       "t": 1797931918000,
       "key": "sunset",
       "locId": "mount-buffalo-664r",
       "loc": "Mount Buffalo",
-      "score": 99,
-      "why": "Mid/high cloud 45%, low cloud 0% here / 0% on the horizon",
+      "score": 100,
+      "why": "Mid/high cloud 36%, low cloud 0% here / 0% on the horizon",
       "sent": 1797687337084
     },
     {
@@ -46,8 +116,8 @@
       "key": "sunset",
       "locId": "mount-mckay-eta1",
       "loc": "Mount McKay",
-      "score": 100,
-      "why": "Mid/high cloud 37%, low cloud 0% here / 0% on the horizon",
+      "score": 99,
+      "why": "Mid/high cloud 56%, low cloud 0% here / 0% on the horizon",
       "sent": 1797603905801
     },
     {
@@ -66,8 +136,8 @@
       "key": "fog",
       "locId": "port-campbell-national-park-3e78",
       "loc": "Port Campbell National Park",
-      "score": 100,
-      "why": "Visibility 220 m, humidity 95%, wind 6 km/h around 2:59am",
+      "score": 60,
+      "why": "Visibility 1.8 km, humidity 93%, wind 7 km/h around 2:59am",
       "sent": 1797548692822
     },
     {
@@ -87,7 +157,7 @@
       "locId": "cape-woolamai",
       "loc": "Cape Woolamai (The Pinnacles)",
       "score": 100,
-      "why": "Visibility 480 m, humidity 96%, wind 6 km/h around 2:50am",
+      "why": "Visibility 480 m, humidity 96%, wind 6 km/h around 3:50am",
       "sent": 1797548692822
     },
     {
@@ -4929,76 +4999,6 @@
       "score": 80,
       "why": "Visibility 2.0 km, humidity 98%, wind 0 km/h around 2:56am",
       "sent": 1794687357423
-    },
-    {
-      "id": "cathedral-abnm|fog|2026-11-18",
-      "t": 1794941745000,
-      "key": "fog",
-      "locId": "cathedral-abnm",
-      "loc": "Cathedral Ranges",
-      "score": 100,
-      "why": "Visibility 500 m, humidity 99%, wind 7 km/h around 2:55am",
-      "sent": 1794687357423
-    },
-    {
-      "id": "cape-woolamai|sunrise|2026-11-18",
-      "t": 1794941673000,
-      "key": "sunrise",
-      "locId": "cape-woolamai",
-      "loc": "Cape Woolamai (The Pinnacles)",
-      "score": 61,
-      "why": "Mid/high cloud 31%, low cloud 2% here / 48% on the horizon",
-      "sent": 1794687357423
-    },
-    {
-      "id": "cape-woolamai|fog|2026-11-18",
-      "t": 1794941673000,
-      "key": "fog",
-      "locId": "cape-woolamai",
-      "loc": "Cape Woolamai (The Pinnacles)",
-      "score": 85,
-      "why": "Visibility 600 m, humidity 89%, wind 6 km/h around 6:54am",
-      "sent": 1794883037939
-    },
-    {
-      "id": "mount-buffalo-664r|sunrise|2026-11-18",
-      "t": 1794941595000,
-      "key": "sunrise",
-      "locId": "mount-buffalo-664r",
-      "loc": "Mount Buffalo",
-      "score": 100,
-      "why": "Mid/high cloud 34%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794785450231
-    },
-    {
-      "id": "mount-mckay-eta1|fog|2026-11-18",
-      "t": 1794941454000,
-      "key": "fog",
-      "locId": "mount-mckay-eta1",
-      "loc": "Mount McKay",
-      "score": 85,
-      "why": "Visibility 620 m, humidity 87%, wind 4 km/h around 2:50am",
-      "sent": 1794687357423
-    },
-    {
-      "id": "mount-mckay-eta1|sunrise|2026-11-18",
-      "t": 1794941454000,
-      "key": "sunrise",
-      "locId": "mount-mckay-eta1",
-      "loc": "Mount McKay",
-      "score": 61,
-      "why": "Mid/high cloud 76%, low cloud 0% here / 36% on the horizon",
-      "sent": 1794935047678
-    },
-    {
-      "id": "gunnamatta|sunset|2026-11-17",
-      "t": 1794906816000,
-      "key": "sunset",
-      "locId": "gunnamatta",
-      "loc": "Gunnamatta Beach",
-      "score": 77,
-      "why": "Mid/high cloud 65%, low cloud 20% here / 30% on the horizon",
-      "sent": 1794883037939
     }
   ],
   "keepalive": 1797548692822
