@@ -1,13 +1,23 @@
 {
   "entries": [
     {
+      "id": "mepunga-77d3|sunset|2026-12-23",
+      "t": 1798019620000,
+      "key": "sunset",
+      "locId": "mepunga-77d3",
+      "loc": "Childers Cove",
+      "score": 71,
+      "why": "Mid/high cloud 34%, low cloud 47% here / 33% on the horizon, clearing after rain, 39% rain chance",
+      "sent": 1797807043986
+    },
+    {
       "id": "flinders-blowhole|moon|2026-12-23",
       "t": 1798017588000,
       "key": "moon",
       "locId": "flinders-blowhole",
       "loc": "Flinders Blowhole",
-      "score": 62,
-      "why": "99% lit moon rises at 8:19pm, 25 min before sunset; 38% low cloud on that horizon",
+      "score": 85,
+      "why": "99% lit moon rises at 8:19pm, 25 min before sunset; 15% low cloud on that horizon",
       "sent": 1797774418515
     },
     {
@@ -16,49 +26,79 @@
       "key": "moon",
       "locId": "rowville-xpvw",
       "loc": "Rowville",
-      "score": 80,
-      "why": "99% lit moon rises at 8:17pm, 25 min before sunset; 20% low cloud on that horizon",
+      "score": 87,
+      "why": "99% lit moon rises at 8:17pm, 25 min before sunset; 13% low cloud on that horizon",
       "sent": 1797774418515
     },
     {
       "id": "cape-schanck|wind|2026-12-23",
-      "t": 1798005600000,
+      "t": 1798002000000,
       "key": "wind",
       "locId": "cape-schanck",
       "loc": "Cape Schanck (Pulpit Rock)",
-      "score": 69,
-      "why": "Gusts to 83 km/h around 5:00pm",
+      "score": 73,
+      "why": "Gusts to 86 km/h around 4:00pm",
       "sent": 1797774418515
     },
     {
       "id": "rowville-xpvw|storm|2026-12-23",
-      "t": 1797991200000,
+      "t": 1797994800000,
       "key": "storm",
       "locId": "rowville-xpvw",
       "loc": "Rowville",
       "score": 75,
-      "why": "Thunderstorm forecast around 1:00pm, 94% rain chance",
+      "why": "Thunderstorm forecast around 2:00pm, 92% rain chance",
       "sent": 1797774418515
     },
     {
       "id": "mount-buffalo-664r|storm|2026-12-23",
-      "t": 1797987600000,
+      "t": 1797984000000,
       "key": "storm",
       "locId": "mount-buffalo-664r",
       "loc": "Mount Buffalo",
       "score": 75,
-      "why": "Thunderstorm forecast around 12:00pm, 100% rain chance",
+      "why": "Thunderstorm forecast around 11:00am, 94% rain chance",
       "sent": 1797774418515
     },
     {
       "id": "mount-mckay-eta1|storm|2026-12-23",
-      "t": 1797984000000,
+      "t": 1797980400000,
       "key": "storm",
       "locId": "mount-mckay-eta1",
       "loc": "Mount McKay",
       "score": 75,
-      "why": "Thunderstorm forecast around 11:00am, 90% rain chance",
+      "why": "Thunderstorm forecast around 10:00am, 94% rain chance",
       "sent": 1797774418515
+    },
+    {
+      "id": "cathedral-abnm|storm|2026-12-23",
+      "t": 1797980400000,
+      "key": "storm",
+      "locId": "cathedral-abnm",
+      "loc": "Cathedral Ranges",
+      "score": 75,
+      "why": "Thunderstorm forecast around 10:00am, 98% rain chance",
+      "sent": 1797807043986
+    },
+    {
+      "id": "portsea-2rdc|storm|2026-12-23",
+      "t": 1797973200000,
+      "key": "storm",
+      "locId": "portsea-2rdc",
+      "loc": "Portsea",
+      "score": 75,
+      "why": "Thunderstorm forecast around 8:00am, 88% rain chance",
+      "sent": 1797807043986
+    },
+    {
+      "id": "albert-park-i4kh|storm|2026-12-23",
+      "t": 1797969600000,
+      "key": "storm",
+      "locId": "albert-park-i4kh",
+      "loc": "Albert Park",
+      "score": 75,
+      "why": "Thunderstorm forecast around 7:00am, 84% rain chance",
+      "sent": 1797807043986
     },
     {
       "id": "mount-buffalo-664r|sunrise|2026-12-23",
@@ -86,8 +126,8 @@
       "key": "sunset",
       "locId": "gunnamatta",
       "loc": "Gunnamatta Beach",
-      "score": 70,
-      "why": "Mid/high cloud 25%, low cloud 0% here / 0% on the horizon",
+      "score": 98,
+      "why": "Mid/high cloud 36%, low cloud 0% here / 0% on the horizon",
       "sent": 1797719554752
     },
     {
@@ -96,8 +136,8 @@
       "key": "sunset",
       "locId": "portsea-2rdc",
       "loc": "Portsea",
-      "score": 69,
-      "why": "Mid/high cloud 25%, low cloud 0% here / 0% on the horizon",
+      "score": 97,
+      "why": "Mid/high cloud 36%, low cloud 0% here / 0% on the horizon",
       "sent": 1797719554752
     },
     {
@@ -126,8 +166,8 @@
       "key": "sunset",
       "locId": "albert-park-i4kh",
       "loc": "Albert Park",
-      "score": 68,
-      "why": "Mid/high cloud 83%, low cloud 0% here / 0% on the horizon",
+      "score": 100,
+      "why": "Mid/high cloud 69%, low cloud 0% here / 0% on the horizon",
       "sent": 1797719554752
     },
     {
@@ -136,8 +176,8 @@
       "key": "sunset",
       "locId": "rowville-xpvw",
       "loc": "Rowville",
-      "score": 100,
-      "why": "Mid/high cloud 46%, low cloud 0% here / 0% on the horizon",
+      "score": 61,
+      "why": "Mid/high cloud 21%, low cloud 0% here / 0% on the horizon",
       "sent": 1797719554752
     },
     {
@@ -4958,46 +4998,6 @@
       "loc": "Cape Schanck (Pulpit Rock)",
       "score": 100,
       "why": "Mid/high cloud 40%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794785450231
-    },
-    {
-      "id": "flinders-blowhole|sunset|2026-11-18",
-      "t": 1794993273000,
-      "key": "sunset",
-      "locId": "flinders-blowhole",
-      "loc": "Flinders Blowhole",
-      "score": 100,
-      "why": "Mid/high cloud 40%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794785450231
-    },
-    {
-      "id": "albert-park-i4kh|sunset|2026-11-18",
-      "t": 1794993174000,
-      "key": "sunset",
-      "locId": "albert-park-i4kh",
-      "loc": "Albert Park",
-      "score": 81,
-      "why": "Mid/high cloud 78%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794850032194
-    },
-    {
-      "id": "rowville-xpvw|sunset|2026-11-18",
-      "t": 1794993130000,
-      "key": "sunset",
-      "locId": "rowville-xpvw",
-      "loc": "Rowville",
-      "score": 74,
-      "why": "Mid/high cloud 80%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794754676874
-    },
-    {
-      "id": "mount-donna-buang-x8z6|sunset|2026-11-18",
-      "t": 1794992979000,
-      "key": "sunset",
-      "locId": "mount-donna-buang-x8z6",
-      "loc": "Mount Donna Buang",
-      "score": 81,
-      "why": "Mid/high cloud 28%, low cloud 0% here / 0% on the horizon",
       "sent": 1794785450231
     }
   ],
