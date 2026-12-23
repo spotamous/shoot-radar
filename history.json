@@ -1,6 +1,46 @@
 {
   "entries": [
     {
+      "id": "mepunga-77d3|sunset|2026-12-26",
+      "t": 1798278891000,
+      "key": "sunset",
+      "locId": "mepunga-77d3",
+      "loc": "Childers Cove",
+      "score": 73,
+      "why": "Mid/high cloud 76%, low cloud 27% here / 4% on the horizon",
+      "sent": 1798038770558
+    },
+    {
+      "id": "mount-william-he8i|sunrise|2026-12-26",
+      "t": 1798225678000,
+      "key": "sunrise",
+      "locId": "mount-william-he8i",
+      "loc": "Mount William",
+      "score": 89,
+      "why": "Mid/high cloud 50%, low cloud 7% here / 15% on the horizon",
+      "sent": 1798038770558
+    },
+    {
+      "id": "albert-park-i4kh|sunrise|2026-12-26",
+      "t": 1798225037000,
+      "key": "sunrise",
+      "locId": "albert-park-i4kh",
+      "loc": "Albert Park",
+      "score": 79,
+      "why": "Mid/high cloud 33%, low cloud 7% here / 27% on the horizon",
+      "sent": 1798038770558
+    },
+    {
+      "id": "rowville-xpvw|sunrise|2026-12-26",
+      "t": 1798224947000,
+      "key": "sunrise",
+      "locId": "rowville-xpvw",
+      "loc": "Rowville",
+      "score": 78,
+      "why": "Mid/high cloud 42%, low cloud 13% here / 27% on the horizon",
+      "sent": 1798038770558
+    },
+    {
       "id": "mount-mckay-eta1|fog|2026-12-26",
       "t": 1798224630000,
       "key": "fog",
@@ -31,6 +71,26 @@
       "sent": 1797952675974
     },
     {
+      "id": "mount-buffalo-664r|sunset|2026-12-25",
+      "t": 1798191197000,
+      "key": "sunset",
+      "locId": "mount-buffalo-664r",
+      "loc": "Mount Buffalo",
+      "score": 77,
+      "why": "Mid/high cloud 59%, low cloud 48% here / 16% on the horizon",
+      "sent": 1798038770558
+    },
+    {
+      "id": "mount-mckay-eta1|sunset|2026-12-25",
+      "t": 1798191078000,
+      "key": "sunset",
+      "locId": "mount-mckay-eta1",
+      "loc": "Mount McKay",
+      "score": 60,
+      "why": "Mid/high cloud 71%, low cloud 68% here / 48% on the horizon",
+      "sent": 1798038770558
+    },
+    {
       "id": "rowville-xpvw|fog|2026-12-25",
       "t": 1798138512000,
       "key": "fog",
@@ -51,14 +111,34 @@
       "sent": 1797952675974
     },
     {
+      "id": "mount-buffalo-664r|fog|2026-12-25",
+      "t": 1798138339000,
+      "key": "fog",
+      "locId": "mount-buffalo-664r",
+      "loc": "Mount Buffalo",
+      "score": 60,
+      "why": "Visibility 1.4 km, humidity 77%, wind 16 km/h around 6:52am",
+      "sent": 1798038770558
+    },
+    {
       "id": "mount-mckay-eta1|fog|2026-12-25",
       "t": 1798138195000,
       "key": "fog",
       "locId": "mount-mckay-eta1",
       "loc": "Mount McKay",
       "score": 100,
-      "why": "Visibility 160 m, humidity 100%, wind 15 km/h around 2:49am",
+      "why": "Visibility 280 m, humidity 98%, wind 17 km/h around 2:49am",
       "sent": 1797952675974
+    },
+    {
+      "id": "flinders-blowhole|moon|2026-12-24",
+      "t": 1798107914000,
+      "key": "moon",
+      "locId": "flinders-blowhole",
+      "loc": "Flinders Blowhole",
+      "score": 83,
+      "why": "100% lit moon rises at 9:25pm, 40 min after sunset; 17% low cloud on that horizon",
+      "sent": 1797873172000
     },
     {
       "id": "rowville-xpvw|moon|2026-12-24",
@@ -66,18 +146,8 @@
       "key": "moon",
       "locId": "rowville-xpvw",
       "loc": "Rowville",
-      "score": 92,
-      "why": "100% lit moon rises at 9:22pm, 40 min after sunset; 8% low cloud on that horizon",
-      "sent": 1797873172000
-    },
-    {
-      "id": "cape-schanck|wind|2026-12-24",
-      "t": 1798059600000,
-      "key": "wind",
-      "locId": "cape-schanck",
-      "loc": "Cape Schanck (Pulpit Rock)",
-      "score": 68,
-      "why": "Gusts to 83 km/h around 8:00am",
+      "score": 62,
+      "why": "100% lit moon rises at 9:22pm, 40 min after sunset; 23% low cloud on that horizon",
       "sent": 1797873172000
     },
     {
@@ -86,18 +156,18 @@
       "key": "fog",
       "locId": "mount-mckay-eta1",
       "loc": "Mount McKay",
-      "score": 88,
-      "why": "Visibility 460 m, humidity 100%, wind 16 km/h around 5:49am",
+      "score": 68,
+      "why": "Visibility 960 m, humidity 100%, wind 13 km/h around 4:49am",
       "sent": 1797904342842
     },
     {
-      "id": "flinders-blowhole|moon|2026-12-24",
-      "t": 1798049936000,
-      "key": "moon",
-      "locId": "flinders-blowhole",
-      "loc": "Flinders Blowhole",
-      "score": 71,
-      "why": "100% lit moon sets at 5:18am, 35 min before sunrise; 29% low cloud on that horizon",
+      "id": "cape-schanck|wind|2026-12-24",
+      "t": 1798038000000,
+      "key": "wind",
+      "locId": "cape-schanck",
+      "loc": "Cape Schanck (Pulpit Rock)",
+      "score": 59,
+      "why": "Gusts to 77 km/h around 2:00am",
       "sent": 1797873172000
     },
     {
@@ -4929,76 +4999,6 @@
       "score": 79,
       "why": "Mid/high cloud 66%, low cloud 0% here / 27% on the horizon",
       "sent": 1795020187836
-    },
-    {
-      "id": "gunnamatta|sunrise|2026-11-19",
-      "t": 1795028178000,
-      "key": "sunrise",
-      "locId": "gunnamatta",
-      "loc": "Gunnamatta Beach",
-      "score": 88,
-      "why": "Mid/high cloud 55%, low cloud 25% here / 0% on the horizon",
-      "sent": 1794785450231
-    },
-    {
-      "id": "portsea-2rdc|sunrise|2026-11-19",
-      "t": 1795028178000,
-      "key": "sunrise",
-      "locId": "portsea-2rdc",
-      "loc": "Portsea",
-      "score": 88,
-      "why": "Mid/high cloud 55%, low cloud 25% here / 0% on the horizon",
-      "sent": 1794785450231
-    },
-    {
-      "id": "portsea-2rdc|fog|2026-11-19",
-      "t": 1795028178000,
-      "key": "fog",
-      "locId": "portsea-2rdc",
-      "loc": "Portsea",
-      "score": 86,
-      "why": "Visibility 360 m, humidity 96%, wind 2 km/h around 5:56am",
-      "sent": 1794785450231
-    },
-    {
-      "id": "rowville-xpvw|fog|2026-11-19",
-      "t": 1795028171000,
-      "key": "fog",
-      "locId": "rowville-xpvw",
-      "loc": "Rowville",
-      "score": 82,
-      "why": "Visibility 460 m, humidity 99%, wind 6 km/h around 3:56am",
-      "sent": 1794785450231
-    },
-    {
-      "id": "cape-schanck|sunrise|2026-11-19",
-      "t": 1795028150000,
-      "key": "sunrise",
-      "locId": "cape-schanck",
-      "loc": "Cape Schanck (Pulpit Rock)",
-      "score": 75,
-      "why": "Mid/high cloud 79%, low cloud 9% here / 0% on the horizon",
-      "sent": 1794785450231
-    },
-    {
-      "id": "flinders-blowhole|fog|2026-11-19",
-      "t": 1795028150000,
-      "key": "fog",
-      "locId": "flinders-blowhole",
-      "loc": "Flinders Blowhole",
-      "score": 64,
-      "why": "Visibility 4.3 km, humidity 97%, wind 2 km/h around 3:55am",
-      "sent": 1794850032194
-    },
-    {
-      "id": "cathedral-abnm|sunrise|2026-11-19",
-      "t": 1795028107000,
-      "key": "sunrise",
-      "locId": "cathedral-abnm",
-      "loc": "Cathedral Ranges",
-      "score": 66,
-      "why": "Mid/high cloud 23%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794883037939
     }
   ],
   "keepalive": 1797548692822
