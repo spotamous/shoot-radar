@@ -1,6 +1,46 @@
 {
   "entries": [
     {
+      "id": "taggerty-river-mjcs|fog|2026-12-27",
+      "t": 1798311369000,
+      "key": "fog",
+      "locId": "taggerty-river-mjcs",
+      "loc": "Taggerty River",
+      "score": 80,
+      "why": "Visibility 19.8 km, humidity 97%, wind 3 km/h around 2:56am",
+      "sent": 1798069890081
+    },
+    {
+      "id": "cathedral-abnm|fog|2026-12-27",
+      "t": 1798311337000,
+      "key": "fog",
+      "locId": "cathedral-abnm",
+      "loc": "Cathedral Ranges",
+      "score": 80,
+      "why": "Visibility 30.3 km, humidity 97%, wind 3 km/h around 2:55am",
+      "sent": 1798069890081
+    },
+    {
+      "id": "mount-buffalo-664r|fog|2026-12-27",
+      "t": 1798311210000,
+      "key": "fog",
+      "locId": "mount-buffalo-664r",
+      "loc": "Mount Buffalo",
+      "score": 77,
+      "why": "Visibility 28.2 km, humidity 97%, wind 5 km/h around 2:53am",
+      "sent": 1798069890081
+    },
+    {
+      "id": "mount-mckay-eta1|fog|2026-12-27",
+      "t": 1798311066000,
+      "key": "fog",
+      "locId": "mount-mckay-eta1",
+      "loc": "Mount McKay",
+      "score": 99,
+      "why": "Visibility 260 m, humidity 100%, wind 7 km/h around 3:51am",
+      "sent": 1798069890081
+    },
+    {
       "id": "mepunga-77d3|sunset|2026-12-26",
       "t": 1798278891000,
       "key": "sunset",
@@ -26,8 +66,8 @@
       "key": "sunrise",
       "locId": "albert-park-i4kh",
       "loc": "Albert Park",
-      "score": 79,
-      "why": "Mid/high cloud 33%, low cloud 7% here / 27% on the horizon",
+      "score": 70,
+      "why": "Mid/high cloud 41%, low cloud 9% here / 37% on the horizon",
       "sent": 1798038770558
     },
     {
@@ -36,9 +76,19 @@
       "key": "sunrise",
       "locId": "rowville-xpvw",
       "loc": "Rowville",
-      "score": 78,
-      "why": "Mid/high cloud 42%, low cloud 13% here / 27% on the horizon",
+      "score": 79,
+      "why": "Mid/high cloud 51%, low cloud 15% here / 27% on the horizon",
       "sent": 1798038770558
+    },
+    {
+      "id": "flinders-blowhole|sunrise|2026-12-26",
+      "t": 1798224905000,
+      "key": "sunrise",
+      "locId": "flinders-blowhole",
+      "loc": "Flinders Blowhole",
+      "score": 60,
+      "why": "Mid/high cloud 52%, low cloud 78% here / 43% on the horizon; low tide falling (low wanted)",
+      "sent": 1798069890081
     },
     {
       "id": "mount-mckay-eta1|fog|2026-12-26",
@@ -56,8 +106,8 @@
       "key": "sunset",
       "locId": "mount-donna-buang-x8z6",
       "loc": "Mount Donna Buang",
-      "score": 66,
-      "why": "Mid/high cloud 24%, low cloud 16% here / 2% on the horizon",
+      "score": 98,
+      "why": "Mid/high cloud 33%, low cloud 5% here / 1% on the horizon",
       "sent": 1797952675974
     },
     {
@@ -66,8 +116,8 @@
       "key": "sunset",
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
-      "score": 82,
-      "why": "Mid/high cloud 59%, low cloud 38% here / 4% on the horizon",
+      "score": 70,
+      "why": "Mid/high cloud 25%, low cloud 13% here / 2% on the horizon",
       "sent": 1797952675974
     },
     {
@@ -91,6 +141,16 @@
       "sent": 1798038770558
     },
     {
+      "id": "rowville-xpvw|moon|2026-12-25",
+      "t": 1798140912000,
+      "key": "moon",
+      "locId": "rowville-xpvw",
+      "loc": "Rowville",
+      "score": 55,
+      "why": "99% lit moon sets at 6:35am, 40 min after sunrise; 45% low cloud on that horizon",
+      "sent": 1798069890081
+    },
+    {
       "id": "rowville-xpvw|fog|2026-12-25",
       "t": 1798138512000,
       "key": "fog",
@@ -106,8 +166,8 @@
       "key": "fog",
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
-      "score": 60,
-      "why": "Visibility 1.2 km, humidity 92%, wind 14 km/h around 5:54am",
+      "score": 85,
+      "why": "Visibility 740 m, humidity 91%, wind 16 km/h around 5:54am",
       "sent": 1797952675974
     },
     {
@@ -136,8 +196,8 @@
       "key": "moon",
       "locId": "flinders-blowhole",
       "loc": "Flinders Blowhole",
-      "score": 83,
-      "why": "100% lit moon rises at 9:25pm, 40 min after sunset; 17% low cloud on that horizon",
+      "score": 96,
+      "why": "100% lit moon rises at 9:25pm, 40 min after sunset; 4% low cloud on that horizon",
       "sent": 1797873172000
     },
     {
@@ -146,8 +206,8 @@
       "key": "moon",
       "locId": "rowville-xpvw",
       "loc": "Rowville",
-      "score": 62,
-      "why": "100% lit moon rises at 9:22pm, 40 min after sunset; 23% low cloud on that horizon",
+      "score": 88,
+      "why": "100% lit moon rises at 9:22pm, 40 min after sunset; 12% low cloud on that horizon",
       "sent": 1797873172000
     },
     {
@@ -4939,66 +4999,6 @@
       "score": 76,
       "why": "Visibility 25.3 km, humidity 97%, wind 6 km/h around 4:07am",
       "sent": 1794785450231
-    },
-    {
-      "id": "mount-william-he8i|sunrise|2026-11-19",
-      "t": 1795028879000,
-      "key": "sunrise",
-      "locId": "mount-william-he8i",
-      "loc": "Mount William",
-      "score": 100,
-      "why": "Mid/high cloud 54%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794883037939
-    },
-    {
-      "id": "mepunga-77d3|sunrise|2026-11-19",
-      "t": 1795028705000,
-      "key": "sunrise",
-      "locId": "mepunga-77d3",
-      "loc": "Childers Cove",
-      "score": 99,
-      "why": "Mid/high cloud 69%, low cloud 0% here / 1% on the horizon",
-      "sent": 1794785450231
-    },
-    {
-      "id": "port-campbell-national-park-3e78|fog|2026-11-19",
-      "t": 1795028593000,
-      "key": "fog",
-      "locId": "port-campbell-national-park-3e78",
-      "loc": "Port Campbell National Park",
-      "score": 81,
-      "why": "Visibility 320 m, humidity 94%, wind 3 km/h around 4:03am",
-      "sent": 1794785450231
-    },
-    {
-      "id": "port-campbell-national-park-3e78|sunrise|2026-11-19",
-      "t": 1795028593000,
-      "key": "sunrise",
-      "locId": "port-campbell-national-park-3e78",
-      "loc": "Port Campbell National Park",
-      "score": 76,
-      "why": "Mid/high cloud 79%, low cloud 0% here / 0% on the horizon",
-      "sent": 1794935047678
-    },
-    {
-      "id": "albert-park-i4kh|fog|2026-11-19",
-      "t": 1795028256000,
-      "key": "fog",
-      "locId": "albert-park-i4kh",
-      "loc": "Albert Park",
-      "score": 69,
-      "why": "Visibility 4.6 km, humidity 97%, wind 4 km/h around 5:57am",
-      "sent": 1794883037939
-    },
-    {
-      "id": "albert-park-i4kh|sunrise|2026-11-19",
-      "t": 1795028256000,
-      "key": "sunrise",
-      "locId": "albert-park-i4kh",
-      "loc": "Albert Park",
-      "score": 79,
-      "why": "Mid/high cloud 66%, low cloud 0% here / 27% on the horizon",
-      "sent": 1795020187836
     }
   ],
   "keepalive": 1797548692822
