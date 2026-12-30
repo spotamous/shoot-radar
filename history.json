@@ -7,7 +7,7 @@
       "locId": "mount-william-he8i",
       "loc": "Mount William",
       "score": 100,
-      "why": "Visibility 400 m, humidity 100%, wind 5 km/h around 5:12am",
+      "why": "Visibility 380 m, humidity 100%, wind 3 km/h around 4:12am",
       "sent": 1798592266458
     },
     {
@@ -17,7 +17,7 @@
       "locId": "mepunga-77d3",
       "loc": "Childers Cove",
       "score": 100,
-      "why": "Visibility 440 m, humidity 95%, wind 8 km/h around 5:09am",
+      "why": "Visibility 380 m, humidity 96%, wind 8 km/h around 6:09am",
       "sent": 1798592266458
     },
     {
@@ -26,8 +26,8 @@
       "key": "fog",
       "locId": "port-campbell-national-park-3e78",
       "loc": "Port Campbell National Park",
-      "score": 85,
-      "why": "Visibility 940 m, humidity 95%, wind 7 km/h around 6:07am",
+      "score": 100,
+      "why": "Visibility 360 m, humidity 91%, wind 6 km/h around 6:07am",
       "sent": 1798592266458
     },
     {
@@ -37,8 +37,18 @@
       "locId": "taggerty-river-mjcs",
       "loc": "Taggerty River",
       "score": 80,
-      "why": "Visibility 19.3 km, humidity 97%, wind 2 km/h around 6:00am",
+      "why": "Visibility 19.3 km, humidity 98%, wind 3 km/h around 5:00am",
       "sent": 1798592266458
+    },
+    {
+      "id": "gunnamatta|sunrise|2027-01-01",
+      "t": 1798743581000,
+      "key": "sunrise",
+      "locId": "gunnamatta",
+      "loc": "Gunnamatta Beach",
+      "score": 64,
+      "why": "Mid/high cloud 34%, low cloud 59% here / 42% on the horizon",
+      "sent": 1798644862952
     },
     {
       "id": "cathedral-abnm|fog|2027-01-01",
@@ -56,8 +66,8 @@
       "key": "fog",
       "locId": "mount-mckay-eta1",
       "loc": "Mount McKay",
-      "score": 100,
-      "why": "Visibility 500 m, humidity 100%, wind 9 km/h around 5:54am",
+      "score": 60,
+      "why": "Visibility 1.6 km, humidity 99%, wind 10 km/h around 5:54am",
       "sent": 1798511764091
     },
     {
@@ -66,8 +76,8 @@
       "key": "sunset",
       "locId": "mepunga-77d3",
       "loc": "Childers Cove",
-      "score": 85,
-      "why": "Mid/high cloud 32%, low cloud 26% here / 20% on the horizon",
+      "score": 74,
+      "why": "Mid/high cloud 34%, low cloud 53% here / 24% on the horizon",
       "sent": 1798511764091
     },
     {
@@ -76,8 +86,8 @@
       "key": "sunset",
       "locId": "port-campbell-national-park-3e78",
       "loc": "Port Campbell National Park",
-      "score": 87,
-      "why": "Mid/high cloud 51%, low cloud 28% here / 14% on the horizon",
+      "score": 78,
+      "why": "Mid/high cloud 45%, low cloud 46% here / 20% on the horizon",
       "sent": 1798481488726
     },
     {
@@ -89,6 +99,16 @@
       "score": 75,
       "why": "Mid/high cloud 42%, low cloud 43% here / 13% on the horizon",
       "sent": 1798481488726
+    },
+    {
+      "id": "albert-park-i4kh|sunset|2026-12-31",
+      "t": 1798710307000,
+      "key": "sunset",
+      "locId": "albert-park-i4kh",
+      "loc": "Albert Park",
+      "score": 68,
+      "why": "Mid/high cloud 34%, low cloud 43% here / 37% on the horizon",
+      "sent": 1798644862952
     },
     {
       "id": "mount-buffalo-664r|sunset|2026-12-31",
@@ -4978,26 +4998,6 @@
       "loc": "Flinders Blowhole",
       "score": 95,
       "why": "Mid/high cloud 57%, low cloud 6% here / 3% on the horizon, clearing after rain",
-      "sent": 1795191742466
-    },
-    {
-      "id": "cape-schanck|sunset|2026-11-23",
-      "t": 1795425599000,
-      "key": "sunset",
-      "locId": "cape-schanck",
-      "loc": "Cape Schanck (Pulpit Rock)",
-      "score": 94,
-      "why": "Mid/high cloud 57%, low cloud 6% here / 5% on the horizon, clearing after rain",
-      "sent": 1795191742466
-    },
-    {
-      "id": "albert-park-i4kh|sunset|2026-11-23",
-      "t": 1795425492000,
-      "key": "sunset",
-      "locId": "albert-park-i4kh",
-      "loc": "Albert Park",
-      "score": 81,
-      "why": "Mid/high cloud 53%, low cloud 24% here / 0% on the horizon",
       "sent": 1795191742466
     }
   ],
