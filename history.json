@@ -1,6 +1,46 @@
 {
   "entries": [
     {
+      "id": "mount-william-he8i|fog|2027-01-02",
+      "t": 1798830768000,
+      "key": "fog",
+      "locId": "mount-william-he8i",
+      "loc": "Mount William",
+      "score": 100,
+      "why": "Visibility 400 m, humidity 100%, wind 5 km/h around 5:12am",
+      "sent": 1798592266458
+    },
+    {
+      "id": "mepunga-77d3|fog|2027-01-02",
+      "t": 1798830557000,
+      "key": "fog",
+      "locId": "mepunga-77d3",
+      "loc": "Childers Cove",
+      "score": 100,
+      "why": "Visibility 440 m, humidity 95%, wind 8 km/h around 5:09am",
+      "sent": 1798592266458
+    },
+    {
+      "id": "port-campbell-national-park-3e78|fog|2027-01-02",
+      "t": 1798830437000,
+      "key": "fog",
+      "locId": "port-campbell-national-park-3e78",
+      "loc": "Port Campbell National Park",
+      "score": 85,
+      "why": "Visibility 940 m, humidity 95%, wind 7 km/h around 6:07am",
+      "sent": 1798592266458
+    },
+    {
+      "id": "taggerty-river-mjcs|fog|2027-01-02",
+      "t": 1798830022000,
+      "key": "fog",
+      "locId": "taggerty-river-mjcs",
+      "loc": "Taggerty River",
+      "score": 80,
+      "why": "Visibility 19.3 km, humidity 97%, wind 2 km/h around 6:00am",
+      "sent": 1798592266458
+    },
+    {
       "id": "cathedral-abnm|fog|2027-01-01",
       "t": 1798743543000,
       "key": "fog",
@@ -17,7 +57,7 @@
       "locId": "mount-mckay-eta1",
       "loc": "Mount McKay",
       "score": 100,
-      "why": "Visibility 280 m, humidity 100%, wind 8 km/h around 2:54am",
+      "why": "Visibility 500 m, humidity 100%, wind 9 km/h around 5:54am",
       "sent": 1798511764091
     },
     {
@@ -26,8 +66,8 @@
       "key": "sunset",
       "locId": "mepunga-77d3",
       "loc": "Childers Cove",
-      "score": 91,
-      "why": "Mid/high cloud 45%, low cloud 10% here / 13% on the horizon",
+      "score": 85,
+      "why": "Mid/high cloud 32%, low cloud 26% here / 20% on the horizon",
       "sent": 1798511764091
     },
     {
@@ -81,6 +121,16 @@
       "sent": 1798413359055
     },
     {
+      "id": "rowville-xpvw|sunrise|2026-12-31",
+      "t": 1798657145000,
+      "key": "sunrise",
+      "locId": "rowville-xpvw",
+      "loc": "Rowville",
+      "score": 67,
+      "why": "Mid/high cloud 79%, low cloud 13% here / 17% on the horizon",
+      "sent": 1798592266458
+    },
+    {
       "id": "gunnamatta|sunrise|2026-12-31",
       "t": 1798657135000,
       "key": "sunrise",
@@ -101,13 +151,23 @@
       "sent": 1798481488726
     },
     {
+      "id": "mount-buffalo-664r|fog|2026-12-31",
+      "t": 1798656970000,
+      "key": "fog",
+      "locId": "mount-buffalo-664r",
+      "loc": "Mount Buffalo",
+      "score": 80,
+      "why": "Visibility 9.2 km, humidity 97%, wind 5 km/h around 6:56am",
+      "sent": 1798592266458
+    },
+    {
       "id": "mount-mckay-eta1|fog|2026-12-31",
       "t": 1798656826000,
       "key": "fog",
       "locId": "mount-mckay-eta1",
       "loc": "Mount McKay",
       "score": 100,
-      "why": "Visibility 200 m, humidity 100%, wind 7 km/h around 2:53am",
+      "why": "Visibility 160 m, humidity 100%, wind 6 km/h around 2:53am",
       "sent": 1798413359055
     },
     {
@@ -116,8 +176,8 @@
       "key": "sunset",
       "locId": "mepunga-77d3",
       "loc": "Childers Cove",
-      "score": 82,
-      "why": "Mid/high cloud 53%, low cloud 21% here / 4% on the horizon",
+      "score": 75,
+      "why": "Mid/high cloud 37%, low cloud 5% here / 28% on the horizon",
       "sent": 1798413359055
     },
     {
@@ -126,8 +186,8 @@
       "key": "sunset",
       "locId": "port-campbell-national-park-3e78",
       "loc": "Port Campbell National Park",
-      "score": 73,
-      "why": "Mid/high cloud 53%, low cloud 30% here / 34% on the horizon",
+      "score": 97,
+      "why": "Mid/high cloud 49%, low cloud 20% here / 16% on the horizon, clearing after rain",
       "sent": 1798382862887
     },
     {
@@ -4939,66 +4999,6 @@
       "score": 81,
       "why": "Mid/high cloud 53%, low cloud 24% here / 0% on the horizon",
       "sent": 1795191742466
-    },
-    {
-      "id": "cape-woolamai|sunset|2026-11-23",
-      "t": 1795425481000,
-      "key": "sunset",
-      "locId": "cape-woolamai",
-      "loc": "Cape Woolamai (The Pinnacles)",
-      "score": 81,
-      "why": "Mid/high cloud 73%, low cloud 5% here / 5% on the horizon",
-      "sent": 1795222619841
-    },
-    {
-      "id": "rowville-xpvw|sunset|2026-11-23",
-      "t": 1795425450000,
-      "key": "sunset",
-      "locId": "rowville-xpvw",
-      "loc": "Rowville",
-      "score": 65,
-      "why": "Mid/high cloud 27%, low cloud 9% here / 13% on the horizon",
-      "sent": 1795275442182
-    },
-    {
-      "id": "mount-buffalo-664r|sunset|2026-11-23",
-      "t": 1795424904000,
-      "key": "sunset",
-      "locId": "mount-buffalo-664r",
-      "loc": "Mount Buffalo",
-      "score": 77,
-      "why": "Mid/high cloud 61%, low cloud 29% here / 30% on the horizon",
-      "sent": 1795191742466
-    },
-    {
-      "id": "mount-mckay-eta1|sunset|2026-11-23",
-      "t": 1795424783000,
-      "key": "sunset",
-      "locId": "mount-mckay-eta1",
-      "loc": "Mount McKay",
-      "score": 84,
-      "why": "Mid/high cloud 67%, low cloud 34% here / 13% on the horizon",
-      "sent": 1795191742466
-    },
-    {
-      "id": "mepunga-77d3|sunrise|2026-11-23",
-      "t": 1795374164000,
-      "key": "sunrise",
-      "locId": "mepunga-77d3",
-      "loc": "Childers Cove",
-      "score": 66,
-      "why": "Mid/high cloud 66%, low cloud 52% here / 28% on the horizon",
-      "sent": 1795305344487
-    },
-    {
-      "id": "port-campbell-national-park-3e78|sunrise|2026-11-23",
-      "t": 1795374050000,
-      "key": "sunrise",
-      "locId": "port-campbell-national-park-3e78",
-      "loc": "Port Campbell National Park",
-      "score": 60,
-      "why": "Mid/high cloud 56%, low cloud 72% here / 12% on the horizon",
-      "sent": 1795305344487
     }
   ],
   "keepalive": 1797548692822
