@@ -7,7 +7,7 @@
       "locId": "mount-william-he8i",
       "loc": "Mount William",
       "score": 85,
-      "why": "Visibility 920 m, humidity 99%, wind 6 km/h around 6:13am",
+      "why": "Visibility 820 m, humidity 99%, wind 7 km/h around 6:13am",
       "sent": 1798677577885
     },
     {
@@ -17,7 +17,7 @@
       "locId": "taggerty-river-mjcs",
       "loc": "Taggerty River",
       "score": 85,
-      "why": "Visibility 940 m, humidity 98%, wind 2 km/h around 5:01am",
+      "why": "Visibility 940 m, humidity 98%, wind 1 km/h around 5:01am",
       "sent": 1798677577885
     },
     {
@@ -27,7 +27,7 @@
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
       "score": 100,
-      "why": "Visibility 460 m, humidity 98%, wind 8 km/h around 3:00am",
+      "why": "Visibility 400 m, humidity 99%, wind 8 km/h around 3:00am",
       "sent": 1798677577885
     },
     {
@@ -37,7 +37,7 @@
       "locId": "cape-woolamai",
       "loc": "Cape Woolamai (The Pinnacles)",
       "score": 100,
-      "why": "Visibility 340 m, humidity 99%, wind 10 km/h around 5:58am",
+      "why": "Visibility 400 m, humidity 97%, wind 11 km/h around 5:58am",
       "sent": 1798677577885
     },
     {
@@ -47,7 +47,7 @@
       "locId": "mount-william-he8i",
       "loc": "Mount William",
       "score": 100,
-      "why": "Visibility 420 m, humidity 100%, wind 1 km/h around 7:12am",
+      "why": "Visibility 500 m, humidity 99%, wind 3 km/h around 4:12am",
       "sent": 1798592266458
     },
     {
@@ -56,8 +56,8 @@
       "key": "fog",
       "locId": "mepunga-77d3",
       "loc": "Childers Cove",
-      "score": 85,
-      "why": "Visibility 720 m, humidity 95%, wind 11 km/h around 7:09am",
+      "score": 100,
+      "why": "Visibility 420 m, humidity 94%, wind 12 km/h around 7:09am",
       "sent": 1798592266458
     },
     {
@@ -86,8 +86,8 @@
       "key": "fog",
       "locId": "cape-woolamai",
       "loc": "Cape Woolamai (The Pinnacles)",
-      "score": 85,
-      "why": "Visibility 560 m, humidity 93%, wind 8 km/h around 6:58am",
+      "score": 100,
+      "why": "Visibility 500 m, humidity 94%, wind 7 km/h around 6:58am",
       "sent": 1798677577885
     },
     {
@@ -117,7 +117,7 @@
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
       "score": 60,
-      "why": "Visibility 1.3 km, humidity 91%, wind 12 km/h around 3:59am",
+      "why": "Visibility 1.3 km, humidity 89%, wind 14 km/h around 5:59am",
       "sent": 1798559846904
     },
     {
