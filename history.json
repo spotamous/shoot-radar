@@ -1,6 +1,46 @@
 {
   "entries": [
     {
+      "id": "mount-william-he8i|fog|2027-01-04",
+      "t": 1799003667000,
+      "key": "fog",
+      "locId": "mount-william-he8i",
+      "loc": "Mount William",
+      "score": 100,
+      "why": "Visibility 480 m, humidity 100%, wind 7 km/h around 6:14am",
+      "sent": 1798764953367
+    },
+    {
+      "id": "taggerty-river-mjcs|fog|2027-01-04",
+      "t": 1799002922000,
+      "key": "fog",
+      "locId": "taggerty-river-mjcs",
+      "loc": "Taggerty River",
+      "score": 85,
+      "why": "Visibility 900 m, humidity 97%, wind 2 km/h around 6:02am",
+      "sent": 1798764953367
+    },
+    {
+      "id": "cathedral-abnm|fog|2027-01-04",
+      "t": 1799002891000,
+      "key": "fog",
+      "locId": "cathedral-abnm",
+      "loc": "Cathedral Ranges",
+      "score": 100,
+      "why": "Visibility 420 m, humidity 99%, wind 9 km/h around 3:01am",
+      "sent": 1798764953367
+    },
+    {
+      "id": "cape-woolamai|fog|2027-01-04",
+      "t": 1799002784000,
+      "key": "fog",
+      "locId": "cape-woolamai",
+      "loc": "Cape Woolamai (The Pinnacles)",
+      "score": 60,
+      "why": "Visibility 1.6 km, humidity 93%, wind 8 km/h around 3:59am",
+      "sent": 1798764953367
+    },
+    {
       "id": "mount-william-he8i|fog|2027-01-03",
       "t": 1798917217000,
       "key": "fog",
@@ -27,7 +67,7 @@
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
       "score": 100,
-      "why": "Visibility 400 m, humidity 99%, wind 8 km/h around 3:00am",
+      "why": "Visibility 360 m, humidity 99%, wind 11 km/h around 5:00am",
       "sent": 1798677577885
     },
     {
@@ -37,7 +77,7 @@
       "locId": "cape-woolamai",
       "loc": "Cape Woolamai (The Pinnacles)",
       "score": 100,
-      "why": "Visibility 400 m, humidity 97%, wind 11 km/h around 5:58am",
+      "why": "Visibility 480 m, humidity 94%, wind 10 km/h around 5:58am",
       "sent": 1798677577885
     },
     {
@@ -46,8 +86,8 @@
       "key": "fog",
       "locId": "mount-william-he8i",
       "loc": "Mount William",
-      "score": 100,
-      "why": "Visibility 500 m, humidity 99%, wind 3 km/h around 4:12am",
+      "score": 80,
+      "why": "Visibility 21.9 km, humidity 97%, wind 5 km/h around 3:12am",
       "sent": 1798592266458
     },
     {
@@ -4959,46 +4999,6 @@
       "score": 99,
       "why": "Mid/high cloud 38%, low cloud 0% here / 1% on the horizon",
       "sent": 1795305344487
-    },
-    {
-      "id": "flinders-blowhole|moon|2026-11-24",
-      "t": 1795512064000,
-      "key": "moon",
-      "locId": "flinders-blowhole",
-      "loc": "Flinders Blowhole",
-      "score": 100,
-      "why": "100% lit moon rises at 8:21pm, 0 min after sunset; 0% low cloud on that horizon",
-      "sent": 1795222619841
-    },
-    {
-      "id": "albert-park-i4kh|sunset|2026-11-24",
-      "t": 1795511956000,
-      "key": "sunset",
-      "locId": "albert-park-i4kh",
-      "loc": "Albert Park",
-      "score": 80,
-      "why": "Mid/high cloud 27%, low cloud 0% here / 0% on the horizon",
-      "sent": 1795462138065
-    },
-    {
-      "id": "cape-woolamai|sunset|2026-11-24",
-      "t": 1795511946000,
-      "key": "sunset",
-      "locId": "cape-woolamai",
-      "loc": "Cape Woolamai (The Pinnacles)",
-      "score": 100,
-      "why": "Mid/high cloud 41%, low cloud 0% here / 0% on the horizon",
-      "sent": 1795275442182
-    },
-    {
-      "id": "rowville-xpvw|moon|2026-11-24",
-      "t": 1795511913000,
-      "key": "moon",
-      "locId": "rowville-xpvw",
-      "loc": "Rowville",
-      "score": 100,
-      "why": "100% lit moon rises at 8:18pm, 0 min after sunset; 0% low cloud on that horizon",
-      "sent": 1795222619841
     }
   ],
   "keepalive": 1797548692822
