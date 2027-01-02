@@ -21,6 +21,26 @@
       "sent": 1798819462036
     },
     {
+      "id": "cape-schanck|milkyway|2027-01-04",
+      "t": 1799064000000,
+      "key": "milkyway",
+      "locId": "cape-schanck",
+      "loc": "Cape Schanck (Pulpit Rock)",
+      "score": 65,
+      "why": "5 h dark, moonless, ≤20% cloud from 11:00pm; core below horizon (Waning crescent, 9% lit)",
+      "sent": 1798851387092
+    },
+    {
+      "id": "cape-woolamai|milkyway|2027-01-04",
+      "t": 1799064000000,
+      "key": "milkyway",
+      "locId": "cape-woolamai",
+      "loc": "Cape Woolamai (The Pinnacles)",
+      "score": 65,
+      "why": "5 h dark, moonless, ≤20% cloud from 11:00pm; core below horizon (Waning crescent, 9% lit)",
+      "sent": 1798851387092
+    },
+    {
       "id": "mepunga-77d3|sunset|2027-01-04",
       "t": 1799056587000,
       "key": "sunset",
@@ -39,6 +59,16 @@
       "score": 72,
       "why": "Mid/high cloud 81%, low cloud 0% here / 0% on the horizon",
       "sent": 1798819462036
+    },
+    {
+      "id": "mount-william-he8i|sunset|2027-01-04",
+      "t": 1799056400000,
+      "key": "sunset",
+      "locId": "mount-william-he8i",
+      "loc": "Mount William",
+      "score": 100,
+      "why": "Mid/high cloud 38%, low cloud 0% here / 0% on the horizon",
+      "sent": 1798851387092
     },
     {
       "id": "gunnamatta|sunset|2027-01-04",
@@ -86,8 +116,8 @@
       "key": "sunset",
       "locId": "cape-woolamai",
       "loc": "Cape Woolamai (The Pinnacles)",
-      "score": 70,
-      "why": "Mid/high cloud 82%, low cloud 0% here / 0% on the horizon",
+      "score": 99,
+      "why": "Mid/high cloud 67%, low cloud 0% here / 2% on the horizon",
       "sent": 1798819462036
     },
     {
@@ -116,8 +146,8 @@
       "key": "sunset",
       "locId": "mount-donna-buang-x8z6",
       "loc": "Mount Donna Buang",
-      "score": 67,
-      "why": "Mid/high cloud 23%, low cloud 0% here / 0% on the horizon",
+      "score": 100,
+      "why": "Mid/high cloud 49%, low cloud 0% here / 0% on the horizon",
       "sent": 1798819462036
     },
     {
@@ -131,13 +161,23 @@
       "sent": 1798819462036
     },
     {
+      "id": "mount-buffalo-664r|sunset|2027-01-04",
+      "t": 1799055325000,
+      "key": "sunset",
+      "locId": "mount-buffalo-664r",
+      "loc": "Mount Buffalo",
+      "score": 100,
+      "why": "Mid/high cloud 65%, low cloud 0% here / 0% on the horizon",
+      "sent": 1798851387092
+    },
+    {
       "id": "mount-mckay-eta1|sunset|2027-01-04",
       "t": 1799055205000,
       "key": "sunset",
       "locId": "mount-mckay-eta1",
       "loc": "Mount McKay",
-      "score": 79,
-      "why": "Mid/high cloud 78%, low cloud 2% here / 0% on the horizon",
+      "score": 70,
+      "why": "Mid/high cloud 24%, low cloud 1% here / 0% on the horizon",
       "sent": 1798819462036
     },
     {
@@ -157,7 +197,7 @@
       "locId": "taggerty-river-mjcs",
       "loc": "Taggerty River",
       "score": 85,
-      "why": "Visibility 900 m, humidity 97%, wind 4 km/h around 5:02am",
+      "why": "Visibility 740 m, humidity 96%, wind 4 km/h around 5:02am",
       "sent": 1798764953367
     },
     {
@@ -167,7 +207,7 @@
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
       "score": 100,
-      "why": "Visibility 420 m, humidity 99%, wind 10 km/h around 3:01am",
+      "why": "Visibility 340 m, humidity 99%, wind 11 km/h around 3:01am",
       "sent": 1798764953367
     },
     {
@@ -186,8 +226,8 @@
       "key": "fog",
       "locId": "mount-william-he8i",
       "loc": "Mount William",
-      "score": 85,
-      "why": "Visibility 720 m, humidity 99%, wind 7 km/h around 6:13am",
+      "score": 80,
+      "why": "Visibility 22.0 km, humidity 98%, wind 7 km/h around 6:13am",
       "sent": 1798677577885
     },
     {
@@ -196,8 +236,8 @@
       "key": "fog",
       "locId": "taggerty-river-mjcs",
       "loc": "Taggerty River",
-      "score": 60,
-      "why": "Visibility 1.5 km, humidity 91%, wind 1 km/h around 7:01am",
+      "score": 85,
+      "why": "Visibility 980 m, humidity 98%, wind 2 km/h around 5:01am",
       "sent": 1798677577885
     },
     {
@@ -207,7 +247,7 @@
       "locId": "cathedral-abnm",
       "loc": "Cathedral Ranges",
       "score": 100,
-      "why": "Visibility 440 m, humidity 99%, wind 10 km/h around 5:00am",
+      "why": "Visibility 420 m, humidity 99%, wind 9 km/h around 3:00am",
       "sent": 1798677577885
     },
     {
@@ -4959,46 +4999,6 @@
       "score": 100,
       "why": "Mid/high cloud 30%, low cloud 0% here / 0% on the horizon",
       "sent": 1795393772222
-    },
-    {
-      "id": "mepunga-77d3|sunrise|2026-11-25",
-      "t": 1795546904000,
-      "key": "sunrise",
-      "locId": "mepunga-77d3",
-      "loc": "Childers Cove",
-      "score": 65,
-      "why": "Mid/high cloud 84%, low cloud 0% here / 0% on the horizon",
-      "sent": 1795362040900
-    },
-    {
-      "id": "port-campbell-national-park-3e78|sunrise|2026-11-25",
-      "t": 1795546790000,
-      "key": "sunrise",
-      "locId": "port-campbell-national-park-3e78",
-      "loc": "Port Campbell National Park",
-      "score": 100,
-      "why": "Mid/high cloud 59%, low cloud 0% here / 0% on the horizon",
-      "sent": 1795362040900
-    },
-    {
-      "id": "albert-park-i4kh|sunrise|2026-11-25",
-      "t": 1795546463000,
-      "key": "sunrise",
-      "locId": "albert-park-i4kh",
-      "loc": "Albert Park",
-      "score": 74,
-      "why": "Mid/high cloud 25%, low cloud 0% here / 0% on the horizon",
-      "sent": 1795494419235
-    },
-    {
-      "id": "gunnamatta|sunrise|2026-11-25",
-      "t": 1795546378000,
-      "key": "sunrise",
-      "locId": "gunnamatta",
-      "loc": "Gunnamatta Beach",
-      "score": 64,
-      "why": "Mid/high cloud 22%, low cloud 0% here / 0% on the horizon",
-      "sent": 1795494419235
     }
   ],
   "keepalive": 1797548692822
